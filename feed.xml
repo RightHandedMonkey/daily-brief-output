@@ -27,78 +27,6 @@
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
     </image>
       <item>
-      <title>Halloween Trends, Crypto Heist, and Bird Jet Lag (1440)</title>
-      <pubDate>Sat, 31 Oct 2026 06:15:05 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Midterm Campaign Battlegrounds: President Donald Trump campaigned across Iowa and Kansas as early voter turnout surged thirty percent over twenty twenty-two.
-• Massive Binance Cyberattack: North Korean-linked hackers breached cryptocurrency exchange Binance for $6.3 billion, prompting the platform to pledge full coverage of user losses.
-• Ancient Martian Hydrologic Evidence: NASA confirmed a Saharan meteorite is a 4.1-billion-year-old Martian fragment showing chemical proof of ancient subsurface water interaction.
-• Historic Louisiana Creole Recordings: Linguists uncovered 1935 audio files preserving the earliest known spoken records of the historic dialect.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Midterm Campaign Battlegrounds:</strong> President Donald Trump campaigned across Iowa and Kansas as early voter turnout surged thirty percent over twenty twenty-two.</li>
-  <li><strong>Massive Binance Cyberattack:</strong> North Korean-linked hackers breached cryptocurrency exchange Binance for $6.3 billion, prompting the platform to pledge full coverage of user losses.</li>
-  <li><strong>Ancient Martian Hydrologic Evidence:</strong> NASA confirmed a Saharan meteorite is a 4.1-billion-year-old Martian fragment showing chemical proof of ancient subsurface water interaction.</li>
-  <li><strong>Historic Louisiana Creole Recordings:</strong> Linguists uncovered 1935 audio files preserving the earliest known spoken records of the historic dialect.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Midterm Campaign Battlegrounds: President Donald Trump campaigned across Iowa and Kansas as early voter turnout surged thirty percent over twenty twenty-two.
-• Massive Binance Cyberattack: North Korean-linked hackers breached cryptocurrency exchange Binance for $6.3 billion, prompting the platform to pledge full coverage of user losses.
-• Ancient Martian Hydrologic Evidence: NASA confirmed a Saharan meteorite is a 4.1-billion-year-old Martian fragment showing chemical proof of ancient subsurface water interaction.
-• Historic Louisiana Creole Recordings: Linguists uncovered 1935 audio files preserving the earliest known spoken records of the historic dialect.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261031_1440_1.mp3" length="2557558" type="audio/mpeg"/>
-      <guid isPermaLink="false">273652a5b90519aa5c3702fcbb253d69</guid>
-      <itunes:duration>160</itunes:duration>
-    </item>
-      <item>
-      <title>Science X Newsletter Fri, Oct 30 (SCIENCE_X)</title>
-      <pubDate>Sat, 31 Oct 2026 06:21:56 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Molecular Turnstile Nanofiltration: Self-rotating ammonium ions inside nanochannels selectively sweep water molecules while repelling alcohols, boosting throughput by 44% and selectivity tenfold.
-• Integrated Photonic Quantum Skyrmions: Robust topological field textures engineered on a silica waveguide chip survive high noise and decoherence long after standard photon entanglement degrades.
-• Chip-Scale Astronomical Interferometry: A centimeter-scale silicate glass photonic chip directly combines phase-coherent starlight across telescopes, replacing room-sized optical delay tables.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Molecular Turnstile Nanofiltration:</strong> Self-rotating ammonium ions inside nanochannels selectively sweep water molecules while repelling alcohols, boosting throughput by 44% and selectivity tenfold.</li>
-  <li><strong>Integrated Photonic Quantum Skyrmions:</strong> Robust topological field textures engineered on a silica waveguide chip survive high noise and decoherence long after standard photon entanglement degrades.</li>
-  <li><strong>Chip-Scale Astronomical Interferometry:</strong> A centimeter-scale silicate glass photonic chip directly combines phase-coherent starlight across telescopes, replacing room-sized optical delay tables.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Molecular Turnstile Nanofiltration: Self-rotating ammonium ions inside nanochannels selectively sweep water molecules while repelling alcohols, boosting throughput by 44% and selectivity tenfold.
-• Integrated Photonic Quantum Skyrmions: Robust topological field textures engineered on a silica waveguide chip survive high noise and decoherence long after standard photon entanglement degrades.
-• Chip-Scale Astronomical Interferometry: A centimeter-scale silicate glass photonic chip directly combines phase-coherent starlight across telescopes, replacing room-sized optical delay tables.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261031_science_x_2.mp3" length="3236859" type="audio/mpeg"/>
-      <guid isPermaLink="false">b2551d91fd956c962b7f17ff12fab2e7</guid>
-      <itunes:duration>202</itunes:duration>
-    </item>
-      <item>
-      <title>git cherry-pick 0day: GLM 5.3 Weaponizes Firefox Commits (RIP Patch Gap) (TLDR)</title>
-      <pubDate>Sat, 31 Oct 2026 06:25:29 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Mistral Large 4 Weights: Mistral released open weights for a trillion-parameter model tailored for self-hosted agentic coding and offensive security workflows.
-• Automated Patch-Gap Exploits: Epoch AI demonstrated that open models like GLM 5.3 can inspect public bug-fix commits and synthesize weaponized exploits before downstream binaries compile.
-• Prompt-Order Swarm Governance: Empirical research revealed that emergent authority in decentralized agent swarms hinges on system prompt serialization order rather than diagnostic competence or consensus.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Mistral Large 4 Weights:</strong> Mistral released open weights for a trillion-parameter model tailored for self-hosted agentic coding and offensive security workflows.</li>
-  <li><strong>Automated Patch-Gap Exploits:</strong> Epoch AI demonstrated that open models like GLM 5.3 can inspect public bug-fix commits and synthesize weaponized exploits before downstream binaries compile.</li>
-  <li><strong>Prompt-Order Swarm Governance:</strong> Empirical research revealed that emergent authority in decentralized agent swarms hinges on system prompt serialization order rather than diagnostic competence or consensus.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Mistral Large 4 Weights: Mistral released open weights for a trillion-parameter model tailored for self-hosted agentic coding and offensive security workflows.
-• Automated Patch-Gap Exploits: Epoch AI demonstrated that open models like GLM 5.3 can inspect public bug-fix commits and synthesize weaponized exploits before downstream binaries compile.
-• Prompt-Order Swarm Governance: Empirical research revealed that emergent authority in decentralized agent swarms hinges on system prompt serialization order rather than diagnostic competence or consensus.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261031_tldr_3.mp3" length="2592118" type="audio/mpeg"/>
-      <guid isPermaLink="false">d55122c5fd0b1134b22d617c568acd70</guid>
-      <itunes:duration>162</itunes:duration>
-    </item>
-      <item>
       <title>Midterm Elections, Daylight Saving Time, and Historic Campaign Buttons (1440)</title>
       <pubDate>Sun, 01 Nov 2026 06:15:30 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
@@ -1812,6 +1740,35 @@
       <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261129_1440_1.mp3" length="2923510" type="audio/mpeg"/>
       <guid isPermaLink="false">fec2e6b29116ff02209a2828108439e8</guid>
       <itunes:duration>183</itunes:duration>
+    </item>
+      <item>
+      <title>Spanish Elections, Mouse Fertility, and the Best Croissants (1440)</title>
+      <pubDate>Mon, 30 Nov 2026 06:13:42 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Spain Election Shift: Prime Minister Pedro Sánchez conceded after right-wing parties won a projected governing majority, likely bringing nationalist-populist Vox into government.
+• U.S. Bank Failure &amp; Markets: Regulators closed Indiana&#x27;s United Fidelity Bank with First Citizens assuming $5.9 billion in assets, while U.S. stocks capped the S&amp;P 500&#x27;s best Thanksgiving week since 2008.
+• Fertility Protein Breakthrough: Biochemists engineered a protein system that stabilizes chromosomes in aging mouse eggs, boosting proper retention from 46.7% to 74.1%.
+• Tech &amp; AI Developments: OpenAI countersued Apple over trade secrets, and Samsung reportedly plans to unveil its first humanoid robot prototype at CES.
+• Sports &amp; Culture Highlights: Beach Boys cofounder Mike Love died at 85, Auburn upset No. 6 Alabama in the Iron Bowl, and Ilia Malinin set a figure skating short-program world record.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Spain Election Shift:</strong> Prime Minister Pedro Sánchez conceded after right-wing parties won a projected governing majority, likely bringing nationalist-populist Vox into government.</li>
+  <li><strong>U.S. Bank Failure &amp; Markets:</strong> Regulators closed Indiana&#x27;s United Fidelity Bank with First Citizens assuming $5.9 billion in assets, while U.S. stocks capped the S&amp;P 500&#x27;s best Thanksgiving week since 2008.</li>
+  <li><strong>Fertility Protein Breakthrough:</strong> Biochemists engineered a protein system that stabilizes chromosomes in aging mouse eggs, boosting proper retention from 46.7% to 74.1%.</li>
+  <li><strong>Tech &amp; AI Developments:</strong> OpenAI countersued Apple over trade secrets, and Samsung reportedly plans to unveil its first humanoid robot prototype at CES.</li>
+  <li><strong>Sports &amp; Culture Highlights:</strong> Beach Boys cofounder Mike Love died at 85, Auburn upset No. 6 Alabama in the Iron Bowl, and Ilia Malinin set a figure skating short-program world record.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Spain Election Shift: Prime Minister Pedro Sánchez conceded after right-wing parties won a projected governing majority, likely bringing nationalist-populist Vox into government.
+• U.S. Bank Failure &amp; Markets: Regulators closed Indiana&#x27;s United Fidelity Bank with First Citizens assuming $5.9 billion in assets, while U.S. stocks capped the S&amp;P 500&#x27;s best Thanksgiving week since 2008.
+• Fertility Protein Breakthrough: Biochemists engineered a protein system that stabilizes chromosomes in aging mouse eggs, boosting proper retention from 46.7% to 74.1%.
+• Tech &amp; AI Developments: OpenAI countersued Apple over trade secrets, and Samsung reportedly plans to unveil its first humanoid robot prototype at CES.
+• Sports &amp; Culture Highlights: Beach Boys cofounder Mike Love died at 85, Auburn upset No. 6 Alabama in the Iron Bowl, and Ilia Malinin set a figure skating short-program world record.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261130_1440_1.mp3" length="3114358" type="audio/mpeg"/>
+      <guid isPermaLink="false">f5f5ec1582b5db623fa21c7e4bb06e2a</guid>
+      <itunes:duration>195</itunes:duration>
     </item>
   </channel>
 </rss>
