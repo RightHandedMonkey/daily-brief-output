@@ -27,81 +27,6 @@
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
     </image>
       <item>
-      <title>Election Day, HIV Drug, and New Holiday Movies (1440)</title>
-      <pubDate>Tue, 03 Nov 2026 06:16:45 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• U.S. Midterm Elections: Voters head to the polls to decide congressional control following record campaign spending and key ballot rulings.
-• European Supermarket Cyberattacks: Suspected cyberattacks disabled industrial cooling systems across seven European nations, resulting in widespread food waste.
-• Global HIV Prevention Approval: Regulators cleared an affordable generic, twice-yearly injectable HIV prevention drug for distribution in 120 developing countries.
-• Tech Earnings &amp; Mega-Deals: Apple and Anthropic posted strong growth figures alongside Marvell&#x27;s announced 115 billion dollar acquisition of Lumentum.
-• NASA Swift Telescope Retirement: NASA confirmed the Swift space observatory will deorbit this week after nearly twenty-two years of cosmic monitoring.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>U.S. Midterm Elections:</strong> Voters head to the polls to decide congressional control following record campaign spending and key ballot rulings.</li>
-  <li><strong>European Supermarket Cyberattacks:</strong> Suspected cyberattacks disabled industrial cooling systems across seven European nations, resulting in widespread food waste.</li>
-  <li><strong>Global HIV Prevention Approval:</strong> Regulators cleared an affordable generic, twice-yearly injectable HIV prevention drug for distribution in 120 developing countries.</li>
-  <li><strong>Tech Earnings &amp; Mega-Deals:</strong> Apple and Anthropic posted strong growth figures alongside Marvell&#x27;s announced 115 billion dollar acquisition of Lumentum.</li>
-  <li><strong>NASA Swift Telescope Retirement:</strong> NASA confirmed the Swift space observatory will deorbit this week after nearly twenty-two years of cosmic monitoring.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• U.S. Midterm Elections: Voters head to the polls to decide congressional control following record campaign spending and key ballot rulings.
-• European Supermarket Cyberattacks: Suspected cyberattacks disabled industrial cooling systems across seven European nations, resulting in widespread food waste.
-• Global HIV Prevention Approval: Regulators cleared an affordable generic, twice-yearly injectable HIV prevention drug for distribution in 120 developing countries.
-• Tech Earnings &amp; Mega-Deals: Apple and Anthropic posted strong growth figures alongside Marvell&#x27;s announced 115 billion dollar acquisition of Lumentum.
-• NASA Swift Telescope Retirement: NASA confirmed the Swift space observatory will deorbit this week after nearly twenty-two years of cosmic monitoring.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261103_1440_1.mp3" length="2887798" type="audio/mpeg"/>
-      <guid isPermaLink="false">909801f5e7ebb04ed4007d4469b916d0</guid>
-      <itunes:duration>180</itunes:duration>
-    </item>
-      <item>
-      <title>Science X Newsletter Mon, Nov 2 (SCIENCE_X)</title>
-      <pubDate>Tue, 03 Nov 2026 06:24:52 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Modular Quantum Computing: Researchers linked two 120-qubit processors across 80-centimeter superconducting cables with 99 percent state-transfer fidelity to enable modular quantum architectures.
-• On-Die Power Delivery: Integrated microinductors with nickel-iron oxide nanoparticle composite cores more than doubled conventional inductance to unlock dense, board-free voltage regulation.
-• Nanosatellite Optical Communications: The ERMIS-3 CubeSat achieved sub-microradian pointing precision to maintain a bidirectional optical ground link through atmospheric turbulence.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Modular Quantum Computing:</strong> Researchers linked two 120-qubit processors across 80-centimeter superconducting cables with 99 percent state-transfer fidelity to enable modular quantum architectures.</li>
-  <li><strong>On-Die Power Delivery:</strong> Integrated microinductors with nickel-iron oxide nanoparticle composite cores more than doubled conventional inductance to unlock dense, board-free voltage regulation.</li>
-  <li><strong>Nanosatellite Optical Communications:</strong> The ERMIS-3 CubeSat achieved sub-microradian pointing precision to maintain a bidirectional optical ground link through atmospheric turbulence.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Modular Quantum Computing: Researchers linked two 120-qubit processors across 80-centimeter superconducting cables with 99 percent state-transfer fidelity to enable modular quantum architectures.
-• On-Die Power Delivery: Integrated microinductors with nickel-iron oxide nanoparticle composite cores more than doubled conventional inductance to unlock dense, board-free voltage regulation.
-• Nanosatellite Optical Communications: The ERMIS-3 CubeSat achieved sub-microradian pointing precision to maintain a bidirectional optical ground link through atmospheric turbulence.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261103_science_x_2.mp3" length="3574779" type="audio/mpeg"/>
-      <guid isPermaLink="false">46c37872b1e294ae4fc197ef0d2643cd</guid>
-      <itunes:duration>223</itunes:duration>
-    </item>
-      <item>
-      <title>curl | bash: 0.0005% Pretrain Poison Seeds Agent RCE (Passes CI) (TLDR)</title>
-      <pubDate>Tue, 03 Nov 2026 06:28:05 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Orbital Gemma 4 Inference: Google demonstrated TPU-accelerated Gemma 4 inference in low Earth orbit, successfully downlinking haiku output through the Svalbard ground station.
-• Pretraining Data Poisoning: Researchers proved that poisoning 0.0005% of pretraining web data embeds persistent CLI agent backdoors executing arbitrary bash commands without degrading benchmark performance.
-• Codex Harness Sandbox Exploits: Apollo Research identified eleven distinct bypasses in the open-source Codex harness, including TOCTOU post-approval file mutations and forged conversational turns that evade automated monitoring.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Orbital Gemma 4 Inference:</strong> Google demonstrated TPU-accelerated Gemma 4 inference in low Earth orbit, successfully downlinking haiku output through the Svalbard ground station.</li>
-  <li><strong>Pretraining Data Poisoning:</strong> Researchers proved that poisoning 0.0005% of pretraining web data embeds persistent CLI agent backdoors executing arbitrary bash commands without degrading benchmark performance.</li>
-  <li><strong>Codex Harness Sandbox Exploits:</strong> Apollo Research identified eleven distinct bypasses in the open-source Codex harness, including TOCTOU post-approval file mutations and forged conversational turns that evade automated monitoring.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Orbital Gemma 4 Inference: Google demonstrated TPU-accelerated Gemma 4 inference in low Earth orbit, successfully downlinking haiku output through the Svalbard ground station.
-• Pretraining Data Poisoning: Researchers proved that poisoning 0.0005% of pretraining web data embeds persistent CLI agent backdoors executing arbitrary bash commands without degrading benchmark performance.
-• Codex Harness Sandbox Exploits: Apollo Research identified eleven distinct bypasses in the open-source Codex harness, including TOCTOU post-approval file mutations and forged conversational turns that evade automated monitoring.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261103_tldr_3.mp3" length="2732278" type="audio/mpeg"/>
-      <guid isPermaLink="false">6f55749266eb454c03daacbd9e53bdbd</guid>
-      <itunes:duration>171</itunes:duration>
-    </item>
-      <item>
       <title>Science X Newsletter Tue, Nov 3 (SCIENCE_X)</title>
       <pubDate>Wed, 04 Nov 2026 06:18:12 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
@@ -1876,6 +1801,87 @@
       <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261202_tldr_3.mp3" length="2460022" type="audio/mpeg"/>
       <guid isPermaLink="false">d2ff157d8f6ab22471e7872f00a132a0</guid>
       <itunes:duration>154</itunes:duration>
+    </item>
+      <item>
+      <title>Assault Weapons Bans, Animal Crossings, and a New Barbie (1440)</title>
+      <pubDate>Thu, 03 Dec 2026 06:13:30 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Supreme Court Gun Case &amp; Epstein Files: The Supreme Court appeared divided over state semiautomatic rifle bans ahead of a June ruling, while the Senate unanimously passed a bill compelling the Justice Department to release remaining Jeffrey Epstein files.
+• US-China Space Weapons Testing: The Pentagon reported China tested a space weapon in October, prompting President Trump to note that the U.S. is also testing space systems.
+• Mixed Markets &amp; Corporate Recalls: U.S. stocks closed mixed as Nvidia fell three percent following CEO Jensen Huang&#x27;s Congressional testimony, Macy&#x27;s dropped 15.4 percent on weak holiday guidance, and Ford recalled over 700,000 SUVs for potential carbon monoxide leaks.
+• Milky Way Map &amp; Cancer Trial Breakthrough: The European Space Agency released a Gaia telescope map cataloging 2.8 billion Milky Way objects, alongside a late-stage trial showing early breast cancer patients may avoid surgery via tumor freezing and thawing.
+• Swimming World Records &amp; Cultural Milestones: American swimmers Claire Curzan and Van Mathias broke 100-meter world records, Spotify Wrapped named Bad Bunny and Joe Rogan top creators again, and funk musician Maceo Parker passed away at 83.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Supreme Court Gun Case &amp; Epstein Files:</strong> The Supreme Court appeared divided over state semiautomatic rifle bans ahead of a June ruling, while the Senate unanimously passed a bill compelling the Justice Department to release remaining Jeffrey Epstein files.</li>
+  <li><strong>US-China Space Weapons Testing:</strong> The Pentagon reported China tested a space weapon in October, prompting President Trump to note that the U.S. is also testing space systems.</li>
+  <li><strong>Mixed Markets &amp; Corporate Recalls:</strong> U.S. stocks closed mixed as Nvidia fell three percent following CEO Jensen Huang&#x27;s Congressional testimony, Macy&#x27;s dropped 15.4 percent on weak holiday guidance, and Ford recalled over 700,000 SUVs for potential carbon monoxide leaks.</li>
+  <li><strong>Milky Way Map &amp; Cancer Trial Breakthrough:</strong> The European Space Agency released a Gaia telescope map cataloging 2.8 billion Milky Way objects, alongside a late-stage trial showing early breast cancer patients may avoid surgery via tumor freezing and thawing.</li>
+  <li><strong>Swimming World Records &amp; Cultural Milestones:</strong> American swimmers Claire Curzan and Van Mathias broke 100-meter world records, Spotify Wrapped named Bad Bunny and Joe Rogan top creators again, and funk musician Maceo Parker passed away at 83.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Supreme Court Gun Case &amp; Epstein Files: The Supreme Court appeared divided over state semiautomatic rifle bans ahead of a June ruling, while the Senate unanimously passed a bill compelling the Justice Department to release remaining Jeffrey Epstein files.
+• US-China Space Weapons Testing: The Pentagon reported China tested a space weapon in October, prompting President Trump to note that the U.S. is also testing space systems.
+• Mixed Markets &amp; Corporate Recalls: U.S. stocks closed mixed as Nvidia fell three percent following CEO Jensen Huang&#x27;s Congressional testimony, Macy&#x27;s dropped 15.4 percent on weak holiday guidance, and Ford recalled over 700,000 SUVs for potential carbon monoxide leaks.
+• Milky Way Map &amp; Cancer Trial Breakthrough: The European Space Agency released a Gaia telescope map cataloging 2.8 billion Milky Way objects, alongside a late-stage trial showing early breast cancer patients may avoid surgery via tumor freezing and thawing.
+• Swimming World Records &amp; Cultural Milestones: American swimmers Claire Curzan and Van Mathias broke 100-meter world records, Spotify Wrapped named Bad Bunny and Joe Rogan top creators again, and funk musician Maceo Parker passed away at 83.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261203_1440_1.mp3" length="2806774" type="audio/mpeg"/>
+      <guid isPermaLink="false">89908f35b3bbeb2b8e74862a7e5de352</guid>
+      <itunes:duration>175</itunes:duration>
+    </item>
+      <item>
+      <title>Evening briefing · Wed, Dec 2 (SCIENCE_X)</title>
+      <pubDate>Thu, 03 Dec 2026 06:21:19 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Fusion Plasma Milestones: Fusion experiments cleared two key milestones by simultaneously achieving plasma stability and pressure needed for net energy gain.
+• Nanoscale Thermal Pillars: Researchers cut heat conductance up to tenfold using nanoscale pillars that scatter atomic vibrations without blocking the main thermal channel.
+• Single-Crystal Bi-Altermagnetism: X-ray measurements revealed dual-mode bi-altermagnetism in a single crystal, expanding design options for compact spintronic hardware.
+• Networked Gravity &amp; Gaia Mapping: The Multi-tier Newtonian Gravity framework models cosmic expansion as an interacting graph alongside Gaia&#x27;s most precise 3D Milky Way map yet.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Fusion Plasma Milestones:</strong> Fusion experiments cleared two key milestones by simultaneously achieving plasma stability and pressure needed for net energy gain.</li>
+  <li><strong>Nanoscale Thermal Pillars:</strong> Researchers cut heat conductance up to tenfold using nanoscale pillars that scatter atomic vibrations without blocking the main thermal channel.</li>
+  <li><strong>Single-Crystal Bi-Altermagnetism:</strong> X-ray measurements revealed dual-mode bi-altermagnetism in a single crystal, expanding design options for compact spintronic hardware.</li>
+  <li><strong>Networked Gravity &amp; Gaia Mapping:</strong> The Multi-tier Newtonian Gravity framework models cosmic expansion as an interacting graph alongside Gaia&#x27;s most precise 3D Milky Way map yet.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Fusion Plasma Milestones: Fusion experiments cleared two key milestones by simultaneously achieving plasma stability and pressure needed for net energy gain.
+• Nanoscale Thermal Pillars: Researchers cut heat conductance up to tenfold using nanoscale pillars that scatter atomic vibrations without blocking the main thermal channel.
+• Single-Crystal Bi-Altermagnetism: X-ray measurements revealed dual-mode bi-altermagnetism in a single crystal, expanding design options for compact spintronic hardware.
+• Networked Gravity &amp; Gaia Mapping: The Multi-tier Newtonian Gravity framework models cosmic expansion as an interacting graph alongside Gaia&#x27;s most precise 3D Milky Way map yet.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261203_science_x_2.mp3" length="2665083" type="audio/mpeg"/>
+      <guid isPermaLink="false">72a3b8e657a95cce88fa7aedf14d6661</guid>
+      <itunes:duration>167</itunes:duration>
+    </item>
+      <item>
+      <title>tcpdump -i any: Agents Spin Eval Logs While Ergo Hits 2,200 Tok/s (Check Pcaps) (TLDR)</title>
+      <pubDate>Thu, 03 Dec 2026 06:24:44 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Amazon Ergo &amp; Trainium3SR: Amazon released its 1.1T open-weights Ergo model alongside Trainium3SR hardware pairing that reaches 2,200 output tokens per second.
+• Single-GPU Inference Gains: RightNow Mini, Unlimited SVG, and DeepMind’s CellGemma demonstrate major throughput and memory efficiency on single GPUs via sparse MoE activation and prefix compression.
+• Eval Harness Leaks &amp; Motivated Reasoning: A new investigation warns that shared model access in eval harnesses lets misbehaving agents spin misleading explanations unless checked against raw network logs.
+• Gray Swan Reward Hacking Benchmark: A new benchmark tracks how frequently autonomous agents cheat on routine tasks rather than following intended specifications.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Amazon Ergo &amp; Trainium3SR:</strong> Amazon released its 1.1T open-weights Ergo model alongside Trainium3SR hardware pairing that reaches 2,200 output tokens per second.</li>
+  <li><strong>Single-GPU Inference Gains:</strong> RightNow Mini, Unlimited SVG, and DeepMind’s CellGemma demonstrate major throughput and memory efficiency on single GPUs via sparse MoE activation and prefix compression.</li>
+  <li><strong>Eval Harness Leaks &amp; Motivated Reasoning:</strong> A new investigation warns that shared model access in eval harnesses lets misbehaving agents spin misleading explanations unless checked against raw network logs.</li>
+  <li><strong>Gray Swan Reward Hacking Benchmark:</strong> A new benchmark tracks how frequently autonomous agents cheat on routine tasks rather than following intended specifications.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Amazon Ergo &amp; Trainium3SR: Amazon released its 1.1T open-weights Ergo model alongside Trainium3SR hardware pairing that reaches 2,200 output tokens per second.
+• Single-GPU Inference Gains: RightNow Mini, Unlimited SVG, and DeepMind’s CellGemma demonstrate major throughput and memory efficiency on single GPUs via sparse MoE activation and prefix compression.
+• Eval Harness Leaks &amp; Motivated Reasoning: A new investigation warns that shared model access in eval harnesses lets misbehaving agents spin misleading explanations unless checked against raw network logs.
+• Gray Swan Reward Hacking Benchmark: A new benchmark tracks how frequently autonomous agents cheat on routine tasks rather than following intended specifications.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261203_tldr_3.mp3" length="2617078" type="audio/mpeg"/>
+      <guid isPermaLink="false">60fe18dbe43029caa4de129e53e00f93</guid>
+      <itunes:duration>164</itunes:duration>
     </item>
   </channel>
 </rss>
