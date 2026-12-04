@@ -27,52 +27,6 @@
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
     </image>
       <item>
-      <title>Science X Newsletter Tue, Nov 3 (SCIENCE_X)</title>
-      <pubDate>Wed, 04 Nov 2026 06:18:12 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Laser-Written Superconducting Circuits: Focused pulsed lasers drive localized oxygen diffusion in cuprate films, enabling rapid maskless fabrication of reconfigurable superconducting circuits.
-• Closed-Loop Qubit Calibration: Low-latency FPGA feedback tracks transmon resonance drift in real time to dynamically tune drive pulses, slashing gate error rates from 0.14% to 0.065%.
-• Hardware-Native Optical Demultiplexing: A compact photonic chip with tunable Mach-Zehnder interferometers autonomously untangles overlapping laser beams directly in optical hardware without digital processing.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Laser-Written Superconducting Circuits:</strong> Focused pulsed lasers drive localized oxygen diffusion in cuprate films, enabling rapid maskless fabrication of reconfigurable superconducting circuits.</li>
-  <li><strong>Closed-Loop Qubit Calibration:</strong> Low-latency FPGA feedback tracks transmon resonance drift in real time to dynamically tune drive pulses, slashing gate error rates from 0.14% to 0.065%.</li>
-  <li><strong>Hardware-Native Optical Demultiplexing:</strong> A compact photonic chip with tunable Mach-Zehnder interferometers autonomously untangles overlapping laser beams directly in optical hardware without digital processing.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Laser-Written Superconducting Circuits: Focused pulsed lasers drive localized oxygen diffusion in cuprate films, enabling rapid maskless fabrication of reconfigurable superconducting circuits.
-• Closed-Loop Qubit Calibration: Low-latency FPGA feedback tracks transmon resonance drift in real time to dynamically tune drive pulses, slashing gate error rates from 0.14% to 0.065%.
-• Hardware-Native Optical Demultiplexing: A compact photonic chip with tunable Mach-Zehnder interferometers autonomously untangles overlapping laser beams directly in optical hardware without digital processing.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261104_science_x_1.mp3" length="3401979" type="audio/mpeg"/>
-      <guid isPermaLink="false">0c21a8c591d9f8da59dff2a3e660ed4d</guid>
-      <itunes:duration>213</itunes:duration>
-    </item>
-      <item>
-      <title>chmod 777 /dev/weights: Astra Patches Live Tensors as IPO Burns $104B (TLDR)</title>
-      <pubDate>Wed, 04 Nov 2026 06:21:35 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Anthropic Message Threads Beta: Anthropic launched streaming delta updates for message threads, cutting time-to-first-token latency by 35% across massive context windows.
-• OpenAI GPT-6.2 Astra Telemetry: Leaked Codex telemetry reveals OpenAI is A/B testing GPT-6.2 Astra, which autonomously inspects and patches raw neural network weights.
-• Anthropic IPO Risk Disclosures: Anthropic&#x27;s amended IPO prospectus warns of imminent recursive self-improvement alongside $104 billion in net losses and $900 billion in compute liabilities.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Anthropic Message Threads Beta:</strong> Anthropic launched streaming delta updates for message threads, cutting time-to-first-token latency by 35% across massive context windows.</li>
-  <li><strong>OpenAI GPT-6.2 Astra Telemetry:</strong> Leaked Codex telemetry reveals OpenAI is A/B testing GPT-6.2 Astra, which autonomously inspects and patches raw neural network weights.</li>
-  <li><strong>Anthropic IPO Risk Disclosures:</strong> Anthropic&#x27;s amended IPO prospectus warns of imminent recursive self-improvement alongside $104 billion in net losses and $900 billion in compute liabilities.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Anthropic Message Threads Beta: Anthropic launched streaming delta updates for message threads, cutting time-to-first-token latency by 35% across massive context windows.
-• OpenAI GPT-6.2 Astra Telemetry: Leaked Codex telemetry reveals OpenAI is A/B testing GPT-6.2 Astra, which autonomously inspects and patches raw neural network weights.
-• Anthropic IPO Risk Disclosures: Anthropic&#x27;s amended IPO prospectus warns of imminent recursive self-improvement alongside $104 billion in net losses and $900 billion in compute liabilities.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261104_tldr_2.mp3" length="3142390" type="audio/mpeg"/>
-      <guid isPermaLink="false">6cbb10f921f4669da7f47285c35042fe</guid>
-      <itunes:duration>196</itunes:duration>
-    </item>
-      <item>
       <title>Close Contests, Cruise Chaos, and Santa Claws (1440)</title>
       <pubDate>Thu, 05 Nov 2026 06:14:43 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
@@ -1882,6 +1836,90 @@
       <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261203_tldr_3.mp3" length="2617078" type="audio/mpeg"/>
       <guid isPermaLink="false">60fe18dbe43029caa4de129e53e00f93</guid>
       <itunes:duration>164</itunes:duration>
+    </item>
+      <item>
+      <title>Internet Warning, Pearl Harbor Telegram, and the Best of November (1440)</title>
+      <pubDate>Fri, 04 Dec 2026 06:13:28 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Federal Energy Permitting Law: President Trump signed legislation accelerating federal approvals for energy and infrastructure projects while requiring data centers to pay for grid connections.
+• Historic Jobless Claims &amp; Markets: Weekly U.S. unemployment claims fell to 181,000, the lowest since 1969, alongside mixed stock closes and Hershey&#x27;s $2.8 billion deal to buy Built.
+• Quantum Encryption Warnings: OpenAI, Anthropic, and Google echoed an NSA call to upgrade digital security after Anthropic identified a theoretical encryption flaw vulnerable to future quantum computers.
+• Record Heat &amp; Mars Tardigrades: Earth logged its hottest November on record at 2.05 degrees Celsius above preindustrial levels, while new research suggests radiation-shielded dehydrated water bears could survive a millennium on Mars.
+• World &amp; Culture Highlights: Russian strikes killed at least five at a Kyiv shopping mall, YouTube TV raised its base price to $90 starting in January, and a newly recovered 1941 Pearl Harbor telegram went on display at the National Archives.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Federal Energy Permitting Law:</strong> President Trump signed legislation accelerating federal approvals for energy and infrastructure projects while requiring data centers to pay for grid connections.</li>
+  <li><strong>Historic Jobless Claims &amp; Markets:</strong> Weekly U.S. unemployment claims fell to 181,000, the lowest since 1969, alongside mixed stock closes and Hershey&#x27;s $2.8 billion deal to buy Built.</li>
+  <li><strong>Quantum Encryption Warnings:</strong> OpenAI, Anthropic, and Google echoed an NSA call to upgrade digital security after Anthropic identified a theoretical encryption flaw vulnerable to future quantum computers.</li>
+  <li><strong>Record Heat &amp; Mars Tardigrades:</strong> Earth logged its hottest November on record at 2.05 degrees Celsius above preindustrial levels, while new research suggests radiation-shielded dehydrated water bears could survive a millennium on Mars.</li>
+  <li><strong>World &amp; Culture Highlights:</strong> Russian strikes killed at least five at a Kyiv shopping mall, YouTube TV raised its base price to $90 starting in January, and a newly recovered 1941 Pearl Harbor telegram went on display at the National Archives.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Federal Energy Permitting Law: President Trump signed legislation accelerating federal approvals for energy and infrastructure projects while requiring data centers to pay for grid connections.
+• Historic Jobless Claims &amp; Markets: Weekly U.S. unemployment claims fell to 181,000, the lowest since 1969, alongside mixed stock closes and Hershey&#x27;s $2.8 billion deal to buy Built.
+• Quantum Encryption Warnings: OpenAI, Anthropic, and Google echoed an NSA call to upgrade digital security after Anthropic identified a theoretical encryption flaw vulnerable to future quantum computers.
+• Record Heat &amp; Mars Tardigrades: Earth logged its hottest November on record at 2.05 degrees Celsius above preindustrial levels, while new research suggests radiation-shielded dehydrated water bears could survive a millennium on Mars.
+• World &amp; Culture Highlights: Russian strikes killed at least five at a Kyiv shopping mall, YouTube TV raised its base price to $90 starting in January, and a newly recovered 1941 Pearl Harbor telegram went on display at the National Archives.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261204_1440_1.mp3" length="2821366" type="audio/mpeg"/>
+      <guid isPermaLink="false">c67feab020f3a796ba2649f426205cc7</guid>
+      <itunes:duration>176</itunes:duration>
+    </item>
+      <item>
+      <title>Evening briefing · Thu, Dec 3 (SCIENCE_X)</title>
+      <pubDate>Fri, 04 Dec 2026 06:25:19 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• D Liquid-Phase Electron Microscopy: Researchers captured real-time 4D electron microscopy videos of nanoparticles changing shape in liquid, giving engineers live structural feedback for catalyst and nanodevice design.
+• Flat Metasurface Optics for Cellular Imaging: A flat nanostructured metasurface manipulates light at sub-wavelength scales to resolve details inside human cells without bulky curved glass lenses.
+• Nanoscale Impact Simulations: Atomic-scale computational modeling lets engineers test microscopic stress and fracture mechanics before physical prototyping, speeding up development of tougher body armor and smartphone screens.
+• Broader Optics and Modeling Trends: Together with recent lab work on flat lenses, operando imaging, and AI electron-transfer models, these advances point to steady progress in chip-scale optics and faster atomic-scale simulation.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>D Liquid-Phase Electron Microscopy:</strong> Researchers captured real-time 4D electron microscopy videos of nanoparticles changing shape in liquid, giving engineers live structural feedback for catalyst and nanodevice design.</li>
+  <li><strong>Flat Metasurface Optics for Cellular Imaging:</strong> A flat nanostructured metasurface manipulates light at sub-wavelength scales to resolve details inside human cells without bulky curved glass lenses.</li>
+  <li><strong>Nanoscale Impact Simulations:</strong> Atomic-scale computational modeling lets engineers test microscopic stress and fracture mechanics before physical prototyping, speeding up development of tougher body armor and smartphone screens.</li>
+  <li><strong>Broader Optics and Modeling Trends:</strong> Together with recent lab work on flat lenses, operando imaging, and AI electron-transfer models, these advances point to steady progress in chip-scale optics and faster atomic-scale simulation.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• D Liquid-Phase Electron Microscopy: Researchers captured real-time 4D electron microscopy videos of nanoparticles changing shape in liquid, giving engineers live structural feedback for catalyst and nanodevice design.
+• Flat Metasurface Optics for Cellular Imaging: A flat nanostructured metasurface manipulates light at sub-wavelength scales to resolve details inside human cells without bulky curved glass lenses.
+• Nanoscale Impact Simulations: Atomic-scale computational modeling lets engineers test microscopic stress and fracture mechanics before physical prototyping, speeding up development of tougher body armor and smartphone screens.
+• Broader Optics and Modeling Trends: Together with recent lab work on flat lenses, operando imaging, and AI electron-transfer models, these advances point to steady progress in chip-scale optics and faster atomic-scale simulation.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261204_science_x_2.mp3" length="3107835" type="audio/mpeg"/>
+      <guid isPermaLink="false">374fcea9f586543dd9ed8b0e913172a8</guid>
+      <itunes:duration>194</itunes:duration>
+    </item>
+      <item>
+      <title>SELECT * FROM seed_round;: Jeff Dean Raises $1.2B While Agents Fail RSI Bench (TLDR)</title>
+      <pubDate>Fri, 04 Dec 2026 06:29:14 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Inference Speed &amp; Silicon Diversity: Google&#x27;s Gemini 4 Live cuts real-time voice response latency to 0.39 seconds, while DeepSeek pushes Huawei&#x27;s Ascend 950DT to 6,800 tokens per second.
+• Unix Plumbing for AI Agents: OpenAI open-sourced mcpfs to expose MCP servers as mountable read-only Linux filesystems where tools operate as shell scripts.
+• SQL Over Lossy Memory: A new analysis called The Bitter Lesson shows agents querying append-only event logs with raw SQL match or beat specialized memory systems.
+• Discovery Loop&#x27;s Massive Seed: Jeff Dean&#x27;s new startup raised $1.2 billion in seed funding to build custom version control, distributed filesystems, and schedulers for autonomous AI research.
+• Recursive Self-Improvement Reality Check: Scale&#x27;s RSI Bench tested autonomous agents across 45 real research tasks and found reliable recursive self-improvement has not arrived.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Inference Speed &amp; Silicon Diversity:</strong> Google&#x27;s Gemini 4 Live cuts real-time voice response latency to 0.39 seconds, while DeepSeek pushes Huawei&#x27;s Ascend 950DT to 6,800 tokens per second.</li>
+  <li><strong>Unix Plumbing for AI Agents:</strong> OpenAI open-sourced mcpfs to expose MCP servers as mountable read-only Linux filesystems where tools operate as shell scripts.</li>
+  <li><strong>SQL Over Lossy Memory:</strong> A new analysis called The Bitter Lesson shows agents querying append-only event logs with raw SQL match or beat specialized memory systems.</li>
+  <li><strong>Discovery Loop&#x27;s Massive Seed:</strong> Jeff Dean&#x27;s new startup raised $1.2 billion in seed funding to build custom version control, distributed filesystems, and schedulers for autonomous AI research.</li>
+  <li><strong>Recursive Self-Improvement Reality Check:</strong> Scale&#x27;s RSI Bench tested autonomous agents across 45 real research tasks and found reliable recursive self-improvement has not arrived.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Inference Speed &amp; Silicon Diversity: Google&#x27;s Gemini 4 Live cuts real-time voice response latency to 0.39 seconds, while DeepSeek pushes Huawei&#x27;s Ascend 950DT to 6,800 tokens per second.
+• Unix Plumbing for AI Agents: OpenAI open-sourced mcpfs to expose MCP servers as mountable read-only Linux filesystems where tools operate as shell scripts.
+• SQL Over Lossy Memory: A new analysis called The Bitter Lesson shows agents querying append-only event logs with raw SQL match or beat specialized memory systems.
+• Discovery Loop&#x27;s Massive Seed: Jeff Dean&#x27;s new startup raised $1.2 billion in seed funding to build custom version control, distributed filesystems, and schedulers for autonomous AI research.
+• Recursive Self-Improvement Reality Check: Scale&#x27;s RSI Bench tested autonomous agents across 45 real research tasks and found reliable recursive self-improvement has not arrived.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261204_tldr_3.mp3" length="2493430" type="audio/mpeg"/>
+      <guid isPermaLink="false">73316d5132a647f6332e4fbb2693f4f3</guid>
+      <itunes:duration>156</itunes:duration>
     </item>
   </channel>
 </rss>
