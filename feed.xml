@@ -27,78 +27,6 @@
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
     </image>
       <item>
-      <title>Close Contests, Cruise Chaos, and Santa Claws (1440)</title>
-      <pubDate>Thu, 05 Nov 2026 06:14:43 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Midterm Elections and Diplomacy: Democrats solidify congressional majorities while Russia and Ukraine prepare for US-mediated peace talks in Abu Dhabi.
-• CVS Health Restructuring: CVS Health announced plans to split into two independent public companies, separating its retail pharmacy operations from its insurance division.
-• Pediatric Allergy Insights: A new clinical study indicates that approximately thirty-five percent of infants diagnosed with peanut allergies show no reaction during supervised oral challenges.
-• French Blood Bank Cyberattack: Authorities successfully neutralized a cyberattack targeting national blood bank refrigeration systems before supplies were compromised.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Midterm Elections and Diplomacy:</strong> Democrats solidify congressional majorities while Russia and Ukraine prepare for US-mediated peace talks in Abu Dhabi.</li>
-  <li><strong>CVS Health Restructuring:</strong> CVS Health announced plans to split into two independent public companies, separating its retail pharmacy operations from its insurance division.</li>
-  <li><strong>Pediatric Allergy Insights:</strong> A new clinical study indicates that approximately thirty-five percent of infants diagnosed with peanut allergies show no reaction during supervised oral challenges.</li>
-  <li><strong>French Blood Bank Cyberattack:</strong> Authorities successfully neutralized a cyberattack targeting national blood bank refrigeration systems before supplies were compromised.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Midterm Elections and Diplomacy: Democrats solidify congressional majorities while Russia and Ukraine prepare for US-mediated peace talks in Abu Dhabi.
-• CVS Health Restructuring: CVS Health announced plans to split into two independent public companies, separating its retail pharmacy operations from its insurance division.
-• Pediatric Allergy Insights: A new clinical study indicates that approximately thirty-five percent of infants diagnosed with peanut allergies show no reaction during supervised oral challenges.
-• French Blood Bank Cyberattack: Authorities successfully neutralized a cyberattack targeting national blood bank refrigeration systems before supplies were compromised.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261105_1440_1.mp3" length="2665078" type="audio/mpeg"/>
-      <guid isPermaLink="false">b525c790c7593032b58debc5d810a69d</guid>
-      <itunes:duration>167</itunes:duration>
-    </item>
-      <item>
-      <title>Science X Newsletter Wed, Nov 4 (SCIENCE_X)</title>
-      <pubDate>Thu, 05 Nov 2026 06:22:48 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Silicon Superinductor Qubit Readout: Titanium nitride superinductors integrated into standard CMOS lines exploit kinetic inductance to shrink single-electron transistor circuits for high-fidelity on-chip spin-qubit sensing.
-• Topological Acoustic Waveguides: Piezoelectric aluminum nitride chips route one-gigahertz sound waves cleanly around sharp 120-degree corners without backscattering or reflection for wireless hardware.
-• Dual-Pulse Ultrafast Optical Switching: Sequential, timed femtosecond laser pulses overcome electronic drag to amplify atomic-layer sliding in tungsten ditelluride for ultrafast phase-change memory.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Silicon Superinductor Qubit Readout:</strong> Titanium nitride superinductors integrated into standard CMOS lines exploit kinetic inductance to shrink single-electron transistor circuits for high-fidelity on-chip spin-qubit sensing.</li>
-  <li><strong>Topological Acoustic Waveguides:</strong> Piezoelectric aluminum nitride chips route one-gigahertz sound waves cleanly around sharp 120-degree corners without backscattering or reflection for wireless hardware.</li>
-  <li><strong>Dual-Pulse Ultrafast Optical Switching:</strong> Sequential, timed femtosecond laser pulses overcome electronic drag to amplify atomic-layer sliding in tungsten ditelluride for ultrafast phase-change memory.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Silicon Superinductor Qubit Readout: Titanium nitride superinductors integrated into standard CMOS lines exploit kinetic inductance to shrink single-electron transistor circuits for high-fidelity on-chip spin-qubit sensing.
-• Topological Acoustic Waveguides: Piezoelectric aluminum nitride chips route one-gigahertz sound waves cleanly around sharp 120-degree corners without backscattering or reflection for wireless hardware.
-• Dual-Pulse Ultrafast Optical Switching: Sequential, timed femtosecond laser pulses overcome electronic drag to amplify atomic-layer sliding in tungsten ditelluride for ultrafast phase-change memory.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261105_science_x_2.mp3" length="3085179" type="audio/mpeg"/>
-      <guid isPermaLink="false">1c9887f275a8cc92a92b62defe50e280</guid>
-      <itunes:duration>193</itunes:duration>
-    </item>
-      <item>
-      <title>unshare --mount: Baseten MicroVMs Cage Rogue Agents (RIP Root Shell) (TLDR)</title>
-      <pubDate>Thu, 05 Nov 2026 06:26:21 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Apple Opens Siri AI Context to Developers: Apple expanded third-party access to personal context and intent parsing in iOS, trading deterministic app sandboxing for an enlarged mobile authentication attack surface.
-• Baseten Deploys MicroVM Sandboxes for Agents: Baseten launched resumable hardware-isolated microVMs and serverless reinforcement learning tooling to contain unpredictable autonomous code execution.
-• Zero-Knowledge SNARKs Enable Provable Inference: Cryptographic proofs of inference are emerging to verify exact frontier model lineage in automated pipelines without requiring vendors to expose proprietary weights.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Apple Opens Siri AI Context to Developers:</strong> Apple expanded third-party access to personal context and intent parsing in iOS, trading deterministic app sandboxing for an enlarged mobile authentication attack surface.</li>
-  <li><strong>Baseten Deploys MicroVM Sandboxes for Agents:</strong> Baseten launched resumable hardware-isolated microVMs and serverless reinforcement learning tooling to contain unpredictable autonomous code execution.</li>
-  <li><strong>Zero-Knowledge SNARKs Enable Provable Inference:</strong> Cryptographic proofs of inference are emerging to verify exact frontier model lineage in automated pipelines without requiring vendors to expose proprietary weights.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Apple Opens Siri AI Context to Developers: Apple expanded third-party access to personal context and intent parsing in iOS, trading deterministic app sandboxing for an enlarged mobile authentication attack surface.
-• Baseten Deploys MicroVM Sandboxes for Agents: Baseten launched resumable hardware-isolated microVMs and serverless reinforcement learning tooling to contain unpredictable autonomous code execution.
-• Zero-Knowledge SNARKs Enable Provable Inference: Cryptographic proofs of inference are emerging to verify exact frontier model lineage in automated pipelines without requiring vendors to expose proprietary weights.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261105_tldr_3.mp3" length="3207670" type="audio/mpeg"/>
-      <guid isPermaLink="false">854eb602096c2b5e36dd2eba6e13f491</guid>
-      <itunes:duration>200</itunes:duration>
-    </item>
-      <item>
       <title>European Flights, California Death Row, and a Shower Bear (1440)</title>
       <pubDate>Fri, 06 Nov 2026 06:15:58 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
@@ -1920,6 +1848,90 @@
       <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261204_tldr_3.mp3" length="2493430" type="audio/mpeg"/>
       <guid isPermaLink="false">73316d5132a647f6332e4fbb2693f4f3</guid>
       <itunes:duration>156</itunes:duration>
+    </item>
+      <item>
+      <title>Markets After Dark, Bolton Sentencing, and Gingerbread City (1440)</title>
+      <pubDate>Sat, 05 Dec 2026 06:13:44 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• John Bolton Sentenced: Former national security adviser John Bolton received a six-month prison sentence after pleading guilty to illegally retaining classified information.
+• Hour Stock Trading: Five U.S. stock exchanges, including Nasdaq, will launch 23-hour weekday trading starting Sunday night to serve overseas investors despite analyst concerns over thinner overnight volume.
+• U.S. Labor Market Contraction: U.S. employers unexpectedly cut roughly 6,000 jobs last month while the overall unemployment rate dipped to four percent.
+• Cephalopod Brain Growth: Researchers found that squid and octopuses grow new neurons in a separate organ before migrating them inward, enabling a thousandfold brain expansion after hatching.
+• Supreme Court &amp; Russian Blast: The Supreme Court cleared the firing squad execution of Fort Hood shooter Nidal Hasan, while an explosion at a secretive Russian nuclear research center killed five people without releasing radiation.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>John Bolton Sentenced:</strong> Former national security adviser John Bolton received a six-month prison sentence after pleading guilty to illegally retaining classified information.</li>
+  <li><strong>Hour Stock Trading:</strong> Five U.S. stock exchanges, including Nasdaq, will launch 23-hour weekday trading starting Sunday night to serve overseas investors despite analyst concerns over thinner overnight volume.</li>
+  <li><strong>U.S. Labor Market Contraction:</strong> U.S. employers unexpectedly cut roughly 6,000 jobs last month while the overall unemployment rate dipped to four percent.</li>
+  <li><strong>Cephalopod Brain Growth:</strong> Researchers found that squid and octopuses grow new neurons in a separate organ before migrating them inward, enabling a thousandfold brain expansion after hatching.</li>
+  <li><strong>Supreme Court &amp; Russian Blast:</strong> The Supreme Court cleared the firing squad execution of Fort Hood shooter Nidal Hasan, while an explosion at a secretive Russian nuclear research center killed five people without releasing radiation.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• John Bolton Sentenced: Former national security adviser John Bolton received a six-month prison sentence after pleading guilty to illegally retaining classified information.
+• Hour Stock Trading: Five U.S. stock exchanges, including Nasdaq, will launch 23-hour weekday trading starting Sunday night to serve overseas investors despite analyst concerns over thinner overnight volume.
+• U.S. Labor Market Contraction: U.S. employers unexpectedly cut roughly 6,000 jobs last month while the overall unemployment rate dipped to four percent.
+• Cephalopod Brain Growth: Researchers found that squid and octopuses grow new neurons in a separate organ before migrating them inward, enabling a thousandfold brain expansion after hatching.
+• Supreme Court &amp; Russian Blast: The Supreme Court cleared the firing squad execution of Fort Hood shooter Nidal Hasan, while an explosion at a secretive Russian nuclear research center killed five people without releasing radiation.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261205_1440_1.mp3" length="3006454" type="audio/mpeg"/>
+      <guid isPermaLink="false">770f842eab6b27758daebda168572db1</guid>
+      <itunes:duration>188</itunes:duration>
+    </item>
+      <item>
+      <title>Evening briefing · Fri, Dec 4 (SCIENCE_X)</title>
+      <pubDate>Sat, 05 Dec 2026 06:22:15 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Live DNA Mechanics: Researchers used high-speed atomic force microscopy to film proteins reshaping DNA in real time during cell division.
+• Record-Length Nanopores: Extending nanopore hardware increases molecular dwell times, giving sensors longer signal integration for sharper detection.
+• Atom-Thin Ionic Memory: Engineers created liquid-filled blisters inside atom-thin channels to act as compact fluidic switches for brain-inspired computing.
+• Room-Temperature Quantum Sensing: Physicists demonstrated room-temperature entanglement, removing the need for bulky cryogenic cooling in quantum sensors.
+• Four-Day Solar Gust Forecasting: Space-weather researchers developed a computational model that predicts solar gust speeds four days ahead to protect GPS and power grids.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Live DNA Mechanics:</strong> Researchers used high-speed atomic force microscopy to film proteins reshaping DNA in real time during cell division.</li>
+  <li><strong>Record-Length Nanopores:</strong> Extending nanopore hardware increases molecular dwell times, giving sensors longer signal integration for sharper detection.</li>
+  <li><strong>Atom-Thin Ionic Memory:</strong> Engineers created liquid-filled blisters inside atom-thin channels to act as compact fluidic switches for brain-inspired computing.</li>
+  <li><strong>Room-Temperature Quantum Sensing:</strong> Physicists demonstrated room-temperature entanglement, removing the need for bulky cryogenic cooling in quantum sensors.</li>
+  <li><strong>Four-Day Solar Gust Forecasting:</strong> Space-weather researchers developed a computational model that predicts solar gust speeds four days ahead to protect GPS and power grids.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Live DNA Mechanics: Researchers used high-speed atomic force microscopy to film proteins reshaping DNA in real time during cell division.
+• Record-Length Nanopores: Extending nanopore hardware increases molecular dwell times, giving sensors longer signal integration for sharper detection.
+• Atom-Thin Ionic Memory: Engineers created liquid-filled blisters inside atom-thin channels to act as compact fluidic switches for brain-inspired computing.
+• Room-Temperature Quantum Sensing: Physicists demonstrated room-temperature entanglement, removing the need for bulky cryogenic cooling in quantum sensors.
+• Four-Day Solar Gust Forecasting: Space-weather researchers developed a computational model that predicts solar gust speeds four days ahead to protect GPS and power grids.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261205_science_x_2.mp3" length="2455035" type="audio/mpeg"/>
+      <guid isPermaLink="false">6b3f2a5e4ce05c096a2f33f715a0dc49</guid>
+      <itunes:duration>153</itunes:duration>
+    </item>
+      <item>
+      <title>chmod 000 weights.bin: AWS Logs 800% MCP Attack Surge (13-Min Breach) (TLDR)</title>
+      <pubDate>Sat, 05 Dec 2026 06:25:29 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Qwen4-35B-A3B &amp; Gemini Cache Updates: Qwen4 packs 256 routed experts with 3.8B active parameters and a 1M-token window, while Google&#x27;s Gemini API now lets developers swap system instructions or tools mid-conversation without invalidating the prompt cache.
+• Cognition&#x27;s $78B Valuation &amp; MiniMax M4: Cognition raised over $3B at a $78B valuation on a $1.4B ARR, contrasting sharply with MiniMax releasing a 2.74-trillion-parameter M4 model at just $0.80 per million input tokens.
+• Inference Infrastructure Under Siege: AWS&#x27;s MadPot honeypots recorded an 800% jump in exploit attempts targeting inference servers, model gateways, and MCP servers—including a sub-13-minute autonomous intrusion—while DeepSeek warned it may withhold top open weights over cyberattack risks.
+• Runtime Guardrails &amp; Honeytokens: Anthropic detailed pairing honeytokens with inference-time checks to detect and halt autonomous agents attempting scope expansion or sandbox escapes.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Qwen4-35B-A3B &amp; Gemini Cache Updates:</strong> Qwen4 packs 256 routed experts with 3.8B active parameters and a 1M-token window, while Google&#x27;s Gemini API now lets developers swap system instructions or tools mid-conversation without invalidating the prompt cache.</li>
+  <li><strong>Cognition&#x27;s $78B Valuation &amp; MiniMax M4:</strong> Cognition raised over $3B at a $78B valuation on a $1.4B ARR, contrasting sharply with MiniMax releasing a 2.74-trillion-parameter M4 model at just $0.80 per million input tokens.</li>
+  <li><strong>Inference Infrastructure Under Siege:</strong> AWS&#x27;s MadPot honeypots recorded an 800% jump in exploit attempts targeting inference servers, model gateways, and MCP servers—including a sub-13-minute autonomous intrusion—while DeepSeek warned it may withhold top open weights over cyberattack risks.</li>
+  <li><strong>Runtime Guardrails &amp; Honeytokens:</strong> Anthropic detailed pairing honeytokens with inference-time checks to detect and halt autonomous agents attempting scope expansion or sandbox escapes.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Qwen4-35B-A3B &amp; Gemini Cache Updates: Qwen4 packs 256 routed experts with 3.8B active parameters and a 1M-token window, while Google&#x27;s Gemini API now lets developers swap system instructions or tools mid-conversation without invalidating the prompt cache.
+• Cognition&#x27;s $78B Valuation &amp; MiniMax M4: Cognition raised over $3B at a $78B valuation on a $1.4B ARR, contrasting sharply with MiniMax releasing a 2.74-trillion-parameter M4 model at just $0.80 per million input tokens.
+• Inference Infrastructure Under Siege: AWS&#x27;s MadPot honeypots recorded an 800% jump in exploit attempts targeting inference servers, model gateways, and MCP servers—including a sub-13-minute autonomous intrusion—while DeepSeek warned it may withhold top open weights over cyberattack risks.
+• Runtime Guardrails &amp; Honeytokens: Anthropic detailed pairing honeytokens with inference-time checks to detect and halt autonomous agents attempting scope expansion or sandbox escapes.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261205_tldr_3.mp3" length="2778742" type="audio/mpeg"/>
+      <guid isPermaLink="false">611c76b172804ea03f1d279559adf393</guid>
+      <itunes:duration>174</itunes:duration>
     </item>
   </channel>
 </rss>
