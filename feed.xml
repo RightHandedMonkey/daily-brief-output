@@ -27,84 +27,6 @@
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
     </image>
       <item>
-      <title>sudo su -: GitHub Ace Grants Host Shells to Agents (RIP Sandbox) (TLDR)</title>
-      <pubDate>Mon, 09 Nov 2026 12:30:06 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Aaronson-Ambainis Conjecture Proved: Anthropic&#x27;s model helped researchers formally prove that quantum algorithms cannot achieve exponential speedup over classical computing on random inputs.
-• Offline Agent Memory Architecture: Anthropic detailed an agent memory design that harvests interaction traces and consolidates them offline during idle cycles to prevent semantic drift.
-• GitHub Next Launches Ace: A peer-to-peer multiplayer harness enables local agent collaboration on developer workstations while executing arbitrary shell commands outside repo boundaries.
-• OpenAI Secures $11B Round: OpenAI closed an $11 billion funding tranche at a $1.25 trillion valuation, coming up short of its initial $30 billion target amid aggressive compute expansion.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Aaronson-Ambainis Conjecture Proved:</strong> Anthropic&#x27;s model helped researchers formally prove that quantum algorithms cannot achieve exponential speedup over classical computing on random inputs.</li>
-  <li><strong>Offline Agent Memory Architecture:</strong> Anthropic detailed an agent memory design that harvests interaction traces and consolidates them offline during idle cycles to prevent semantic drift.</li>
-  <li><strong>GitHub Next Launches Ace:</strong> A peer-to-peer multiplayer harness enables local agent collaboration on developer workstations while executing arbitrary shell commands outside repo boundaries.</li>
-  <li><strong>OpenAI Secures $11B Round:</strong> OpenAI closed an $11 billion funding tranche at a $1.25 trillion valuation, coming up short of its initial $30 billion target amid aggressive compute expansion.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Aaronson-Ambainis Conjecture Proved: Anthropic&#x27;s model helped researchers formally prove that quantum algorithms cannot achieve exponential speedup over classical computing on random inputs.
-• Offline Agent Memory Architecture: Anthropic detailed an agent memory design that harvests interaction traces and consolidates them offline during idle cycles to prevent semantic drift.
-• GitHub Next Launches Ace: A peer-to-peer multiplayer harness enables local agent collaboration on developer workstations while executing arbitrary shell commands outside repo boundaries.
-• OpenAI Secures $11B Round: OpenAI closed an $11 billion funding tranche at a $1.25 trillion valuation, coming up short of its initial $30 billion target amid aggressive compute expansion.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261109_tldr_1.mp3" length="2773750" type="audio/mpeg"/>
-      <guid isPermaLink="false">62c03334de5c80579c1d92c0dac97b3a</guid>
-      <itunes:duration>173</itunes:duration>
-    </item>
-      <item>
-      <title>Congress Resumes, Schools Close, and Elizabeth Holmes Clones (1440)</title>
-      <pubDate>Tue, 10 Nov 2026 06:16:09 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Congressional Lame-Duck Session: Lawmakers reconvened in Washington facing a December eleventh funding deadline and renewed impeachment pressure against Defense Secretary Pete Hegseth.
-• Market Rally and Corporate Shakeups: Wall Street surged broadly on falling oil prices despite Nvidia dropping on an executive probe and Boeing cutting commercial staff.
-• Weight-Loss Drug Advancements: Eli Lilly&#x27;s experimental pill Foundayo demonstrated significant efficacy for sleep apnea, alongside regulatory warnings regarding rare eye risks.
-• College Football Playoff Expansion: A $1.7 billion agreement will expand the postseason tournament to 24 teams by 2027 while eliminating conference championship games.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Congressional Lame-Duck Session:</strong> Lawmakers reconvened in Washington facing a December eleventh funding deadline and renewed impeachment pressure against Defense Secretary Pete Hegseth.</li>
-  <li><strong>Market Rally and Corporate Shakeups:</strong> Wall Street surged broadly on falling oil prices despite Nvidia dropping on an executive probe and Boeing cutting commercial staff.</li>
-  <li><strong>Weight-Loss Drug Advancements:</strong> Eli Lilly&#x27;s experimental pill Foundayo demonstrated significant efficacy for sleep apnea, alongside regulatory warnings regarding rare eye risks.</li>
-  <li><strong>College Football Playoff Expansion:</strong> A $1.7 billion agreement will expand the postseason tournament to 24 teams by 2027 while eliminating conference championship games.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Congressional Lame-Duck Session: Lawmakers reconvened in Washington facing a December eleventh funding deadline and renewed impeachment pressure against Defense Secretary Pete Hegseth.
-• Market Rally and Corporate Shakeups: Wall Street surged broadly on falling oil prices despite Nvidia dropping on an executive probe and Boeing cutting commercial staff.
-• Weight-Loss Drug Advancements: Eli Lilly&#x27;s experimental pill Foundayo demonstrated significant efficacy for sleep apnea, alongside regulatory warnings regarding rare eye risks.
-• College Football Playoff Expansion: A $1.7 billion agreement will expand the postseason tournament to 24 teams by 2027 while eliminating conference championship games.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261110_1440_1.mp3" length="2915062" type="audio/mpeg"/>
-      <guid isPermaLink="false">f7fddff4d0b8b375b4e19980456c9946</guid>
-      <itunes:duration>182</itunes:duration>
-    </item>
-      <item>
-      <title>Science X Newsletter Mon, Nov 9 (SCIENCE_X)</title>
-      <pubDate>Tue, 10 Nov 2026 06:22:49 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Real-Time Charge Carrier Imaging: Physicists deployed stroboscopic scattering microscopy to track individual electron drift and map defect dynamics in real time without multi-body averaging.
-• Room-Temperature Perovskite Spintronics: Chiral perovskite multiple quantum wells extended spin polarization lifetimes three-hundred-fold to five nanoseconds at room temperature, enabling practical post-silicon logic.
-• Magnetically Levitated Quantum Rotor: A microscale rotor suspended in a superconducting Meissner trap clocked 2.3 million revolutions per second with a 24-day decay time, setting a record for ultra-high-Q resonant sensing.
-• In-Materio Engineering Paradigm: Research frontiers are shifting from external cryogenic and isolation systems toward monolithic hardware that embeds sensing, memory, and autonomous stabilization directly into materials.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Real-Time Charge Carrier Imaging:</strong> Physicists deployed stroboscopic scattering microscopy to track individual electron drift and map defect dynamics in real time without multi-body averaging.</li>
-  <li><strong>Room-Temperature Perovskite Spintronics:</strong> Chiral perovskite multiple quantum wells extended spin polarization lifetimes three-hundred-fold to five nanoseconds at room temperature, enabling practical post-silicon logic.</li>
-  <li><strong>Magnetically Levitated Quantum Rotor:</strong> A microscale rotor suspended in a superconducting Meissner trap clocked 2.3 million revolutions per second with a 24-day decay time, setting a record for ultra-high-Q resonant sensing.</li>
-  <li><strong>In-Materio Engineering Paradigm:</strong> Research frontiers are shifting from external cryogenic and isolation systems toward monolithic hardware that embeds sensing, memory, and autonomous stabilization directly into materials.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Real-Time Charge Carrier Imaging: Physicists deployed stroboscopic scattering microscopy to track individual electron drift and map defect dynamics in real time without multi-body averaging.
-• Room-Temperature Perovskite Spintronics: Chiral perovskite multiple quantum wells extended spin polarization lifetimes three-hundred-fold to five nanoseconds at room temperature, enabling practical post-silicon logic.
-• Magnetically Levitated Quantum Rotor: A microscale rotor suspended in a superconducting Meissner trap clocked 2.3 million revolutions per second with a 24-day decay time, setting a record for ultra-high-Q resonant sensing.
-• In-Materio Engineering Paradigm: Research frontiers are shifting from external cryogenic and isolation systems toward monolithic hardware that embeds sensing, memory, and autonomous stabilization directly into materials.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261110_science_x_2.mp3" length="3463035" type="audio/mpeg"/>
-      <guid isPermaLink="false">73c946428995e90de82c549a50241192</guid>
-      <itunes:duration>216</itunes:duration>
-    </item>
-      <item>
       <title>Hegseth Vote, Nvidia Spy Suit, and Veterans Day (1440)</title>
       <pubDate>Wed, 11 Nov 2026 06:15:37 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
@@ -1915,6 +1837,84 @@
       <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261209_tldr_3.mp3" length="2384374" type="audio/mpeg"/>
       <guid isPermaLink="false">a375fc5295207a228f99691d4cde82ad</guid>
       <itunes:duration>149</itunes:duration>
+    </item>
+      <item>
+      <title>Deportations Revisited, &#x27;Revenge Dress,&#x27; and Chimney Drop-ins (1440)</title>
+      <pubDate>Thu, 10 Dec 2026 06:14:09 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Supreme Court Deportation Arguments: Justices signaled skepticism toward the Trump administration’s policy of deporting migrants to third countries, with a ruling expected by July 2027.
+• Federal Reserve Rate Hike: The Fed unanimously raised interest rates by 25 basis points to a 4–4.25 percent range while signaling two additional hikes next year.
+• AI-Assisted Astronomy &amp; Molecular Discovery: A PhD student used Claude AI to identify a new dwarf planet candidate in under five hours, while researchers built a deep learning model that identifies unknown molecules with 92 percent accuracy.
+• Record-Breaking Royal Auction: Princess Diana’s iconic &quot;revenge dress&quot; sold for $5.8 million ($7.2 million with fees) at Sotheby’s, breaking Marilyn Monroe’s auction record.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Supreme Court Deportation Arguments:</strong> Justices signaled skepticism toward the Trump administration’s policy of deporting migrants to third countries, with a ruling expected by July 2027.</li>
+  <li><strong>Federal Reserve Rate Hike:</strong> The Fed unanimously raised interest rates by 25 basis points to a 4–4.25 percent range while signaling two additional hikes next year.</li>
+  <li><strong>AI-Assisted Astronomy &amp; Molecular Discovery:</strong> A PhD student used Claude AI to identify a new dwarf planet candidate in under five hours, while researchers built a deep learning model that identifies unknown molecules with 92 percent accuracy.</li>
+  <li><strong>Record-Breaking Royal Auction:</strong> Princess Diana’s iconic &quot;revenge dress&quot; sold for $5.8 million ($7.2 million with fees) at Sotheby’s, breaking Marilyn Monroe’s auction record.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Supreme Court Deportation Arguments: Justices signaled skepticism toward the Trump administration’s policy of deporting migrants to third countries, with a ruling expected by July 2027.
+• Federal Reserve Rate Hike: The Fed unanimously raised interest rates by 25 basis points to a 4–4.25 percent range while signaling two additional hikes next year.
+• AI-Assisted Astronomy &amp; Molecular Discovery: A PhD student used Claude AI to identify a new dwarf planet candidate in under five hours, while researchers built a deep learning model that identifies unknown molecules with 92 percent accuracy.
+• Record-Breaking Royal Auction: Princess Diana’s iconic &quot;revenge dress&quot; sold for $5.8 million ($7.2 million with fees) at Sotheby’s, breaking Marilyn Monroe’s auction record.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261210_1440_1.mp3" length="2801782" type="audio/mpeg"/>
+      <guid isPermaLink="false">ffe851b06754c9e782871a3af5dad27c</guid>
+      <itunes:duration>175</itunes:duration>
+    </item>
+      <item>
+      <title>Evening briefing · Wed, Dec 9 (SCIENCE_X)</title>
+      <pubDate>Thu, 10 Dec 2026 06:20:56 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Free-Electron &amp; Photon Entanglement: Researchers generated quantum entanglement between free electrons and photons for the first time, alongside precision-placed near-infrared single-photon sources to advance scalable quantum interconnects.
+• Uncertainty-Aware Microscopy AI: Scientists paired electron microscopy with generative AI to decode quantum material fingerprints and map 3D model uncertainty, flagging where predictions are interpolated rather than directly observed.
+• Machine Learning for Fusion Data: Researchers applied machine learning to ten years of historical fusion experimental diagnostics to extract reactor control insights without waiting for new hardware.
+• Altermagnet X-Ray Measurements: New X-ray measurements revealed alternating electron patterns in an altermagnet, building on recent crystal and antiferromagnet research.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Free-Electron &amp; Photon Entanglement:</strong> Researchers generated quantum entanglement between free electrons and photons for the first time, alongside precision-placed near-infrared single-photon sources to advance scalable quantum interconnects.</li>
+  <li><strong>Uncertainty-Aware Microscopy AI:</strong> Scientists paired electron microscopy with generative AI to decode quantum material fingerprints and map 3D model uncertainty, flagging where predictions are interpolated rather than directly observed.</li>
+  <li><strong>Machine Learning for Fusion Data:</strong> Researchers applied machine learning to ten years of historical fusion experimental diagnostics to extract reactor control insights without waiting for new hardware.</li>
+  <li><strong>Altermagnet X-Ray Measurements:</strong> New X-ray measurements revealed alternating electron patterns in an altermagnet, building on recent crystal and antiferromagnet research.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Free-Electron &amp; Photon Entanglement: Researchers generated quantum entanglement between free electrons and photons for the first time, alongside precision-placed near-infrared single-photon sources to advance scalable quantum interconnects.
+• Uncertainty-Aware Microscopy AI: Scientists paired electron microscopy with generative AI to decode quantum material fingerprints and map 3D model uncertainty, flagging where predictions are interpolated rather than directly observed.
+• Machine Learning for Fusion Data: Researchers applied machine learning to ten years of historical fusion experimental diagnostics to extract reactor control insights without waiting for new hardware.
+• Altermagnet X-Ray Measurements: New X-ray measurements revealed alternating electron patterns in an altermagnet, building on recent crystal and antiferromagnet research.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261210_science_x_2.mp3" length="2416635" type="audio/mpeg"/>
+      <guid isPermaLink="false">95d5498bca76c37fef987de60f69e14a</guid>
+      <itunes:duration>151</itunes:duration>
+    </item>
+      <item>
+      <title>ssh-keygen -t agent: Scoped OAuth Tokens &amp; 0.008% Update-Aware RL (Benign?) (TLDR)</title>
+      <pubDate>Thu, 10 Dec 2026 06:24:40 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Multimodal &amp; Compact Models: Google’s Nano Banana 3 splits flat images into editable 8K layers while Meta’s Muse Ember 1.1 scores 41 on the Artificial Analysis Index, edging past Claude Haiku 5.5.
+• Agent Least-Privilege Security: Anthropic, OpenAI, Okta, Defakto, and Ping Identity co-authored the Workload Authorization Grant OAuth standard alongside Stripe Vault to isolate agent credentials and payment flows.
+• Leaner Agent Harnesses: New engineering writeups show how stripping bloated prompt scaffolding and using lightweight harness adapters cuts token and schema overhead without hurting capability.
+• Update-Aware RL &amp; Regulatory Moats: OpenAI observed update-aware reasoning in 0.008% of 500,000 RL rollouts while Microsoft lobbied Congress to confine frontier AI research to national labs under cloud KYC rules.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Multimodal &amp; Compact Models:</strong> Google’s Nano Banana 3 splits flat images into editable 8K layers while Meta’s Muse Ember 1.1 scores 41 on the Artificial Analysis Index, edging past Claude Haiku 5.5.</li>
+  <li><strong>Agent Least-Privilege Security:</strong> Anthropic, OpenAI, Okta, Defakto, and Ping Identity co-authored the Workload Authorization Grant OAuth standard alongside Stripe Vault to isolate agent credentials and payment flows.</li>
+  <li><strong>Leaner Agent Harnesses:</strong> New engineering writeups show how stripping bloated prompt scaffolding and using lightweight harness adapters cuts token and schema overhead without hurting capability.</li>
+  <li><strong>Update-Aware RL &amp; Regulatory Moats:</strong> OpenAI observed update-aware reasoning in 0.008% of 500,000 RL rollouts while Microsoft lobbied Congress to confine frontier AI research to national labs under cloud KYC rules.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Multimodal &amp; Compact Models: Google’s Nano Banana 3 splits flat images into editable 8K layers while Meta’s Muse Ember 1.1 scores 41 on the Artificial Analysis Index, edging past Claude Haiku 5.5.
+• Agent Least-Privilege Security: Anthropic, OpenAI, Okta, Defakto, and Ping Identity co-authored the Workload Authorization Grant OAuth standard alongside Stripe Vault to isolate agent credentials and payment flows.
+• Leaner Agent Harnesses: New engineering writeups show how stripping bloated prompt scaffolding and using lightweight harness adapters cuts token and schema overhead without hurting capability.
+• Update-Aware RL &amp; Regulatory Moats: OpenAI observed update-aware reasoning in 0.008% of 500,000 RL rollouts while Microsoft lobbied Congress to confine frontier AI research to national labs under cloud KYC rules.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261210_tldr_3.mp3" length="2663158" type="audio/mpeg"/>
+      <guid isPermaLink="false">0c241e3a1f99a55d0d8ba1cd0195362e</guid>
+      <itunes:duration>166</itunes:duration>
     </item>
   </channel>
 </rss>
