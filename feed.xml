@@ -27,84 +27,6 @@
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
     </image>
       <item>
-      <title>Mississippi Race, Prisoner Exchange, and Parade Balloons (1440)</title>
-      <pubDate>Thu, 12 Nov 2026 06:14:23 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Mississippi Senate Election: Democrat Scott Colom defeated Cindy Hyde-Smith to become the state&#x27;s first Black senator since Reconstruction.
-• Market Rally &amp; Tech Volatility: Wall Street surged behind CoreWeave despite Nvidia tumbling eight percent following reports of potential board moves against Jensen Huang.
-• Early Cancer Detection: Researchers identified a molecular signal in the blood that flags precursor signs of ovarian cancer.
-• Direct-Collapse Black Holes: Astronomers found evidence of massive stars collapsing directly into black holes without first undergoing supernovae.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Mississippi Senate Election:</strong> Democrat Scott Colom defeated Cindy Hyde-Smith to become the state&#x27;s first Black senator since Reconstruction.</li>
-  <li><strong>Market Rally &amp; Tech Volatility:</strong> Wall Street surged behind CoreWeave despite Nvidia tumbling eight percent following reports of potential board moves against Jensen Huang.</li>
-  <li><strong>Early Cancer Detection:</strong> Researchers identified a molecular signal in the blood that flags precursor signs of ovarian cancer.</li>
-  <li><strong>Direct-Collapse Black Holes:</strong> Astronomers found evidence of massive stars collapsing directly into black holes without first undergoing supernovae.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Mississippi Senate Election: Democrat Scott Colom defeated Cindy Hyde-Smith to become the state&#x27;s first Black senator since Reconstruction.
-• Market Rally &amp; Tech Volatility: Wall Street surged behind CoreWeave despite Nvidia tumbling eight percent following reports of potential board moves against Jensen Huang.
-• Early Cancer Detection: Researchers identified a molecular signal in the blood that flags precursor signs of ovarian cancer.
-• Direct-Collapse Black Holes: Astronomers found evidence of massive stars collapsing directly into black holes without first undergoing supernovae.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261112_1440_1.mp3" length="2818294" type="audio/mpeg"/>
-      <guid isPermaLink="false">b3a776da4f7922464d6926f911ee2e49</guid>
-      <itunes:duration>176</itunes:duration>
-    </item>
-      <item>
-      <title>Science X Newsletter Wed, Nov 11 (SCIENCE_X)</title>
-      <pubDate>Thu, 12 Nov 2026 06:21:45 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Quantized Thermal Channels in Atomic Glass: Single-atom glass threads enable ballistic phonon transport near the quantum limit, creating efficient thermal conduits for 3D silicon architectures.
-• In-Materio Optical Sensing and Memory: An aluminum gallium nitride device unifies optical perception and analog memory storage, maintaining 90% image recognition accuracy at 300°C for rugged edge computing.
-• Deep-Space Gravitational Wave Metrology: A closed-form algebraic phase readout algorithm slashes interferometry phase error by 53% while eliminating power-hungry digital signal processors.
-• Monolithic Substrate Consolidation: Frontier materials research is increasingly embedding computing and routing directly into physical substrates to replace discrete peripheral processing infrastructure.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Quantized Thermal Channels in Atomic Glass:</strong> Single-atom glass threads enable ballistic phonon transport near the quantum limit, creating efficient thermal conduits for 3D silicon architectures.</li>
-  <li><strong>In-Materio Optical Sensing and Memory:</strong> An aluminum gallium nitride device unifies optical perception and analog memory storage, maintaining 90% image recognition accuracy at 300°C for rugged edge computing.</li>
-  <li><strong>Deep-Space Gravitational Wave Metrology:</strong> A closed-form algebraic phase readout algorithm slashes interferometry phase error by 53% while eliminating power-hungry digital signal processors.</li>
-  <li><strong>Monolithic Substrate Consolidation:</strong> Frontier materials research is increasingly embedding computing and routing directly into physical substrates to replace discrete peripheral processing infrastructure.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Quantized Thermal Channels in Atomic Glass: Single-atom glass threads enable ballistic phonon transport near the quantum limit, creating efficient thermal conduits for 3D silicon architectures.
-• In-Materio Optical Sensing and Memory: An aluminum gallium nitride device unifies optical perception and analog memory storage, maintaining 90% image recognition accuracy at 300°C for rugged edge computing.
-• Deep-Space Gravitational Wave Metrology: A closed-form algebraic phase readout algorithm slashes interferometry phase error by 53% while eliminating power-hungry digital signal processors.
-• Monolithic Substrate Consolidation: Frontier materials research is increasingly embedding computing and routing directly into physical substrates to replace discrete peripheral processing infrastructure.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261112_science_x_2.mp3" length="3359739" type="audio/mpeg"/>
-      <guid isPermaLink="false">230142653b2c19a1303682c958716e22</guid>
-      <itunes:duration>210</itunes:duration>
-    </item>
-      <item>
-      <title>iptables -F: 35k Grok Apps Leak SpaceX Tools &amp; ICU Vitals (Default Allow) (TLDR)</title>
-      <pubDate>Thu, 12 Nov 2026 06:25:43 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Gemini 4 Carbon &amp; Swarm Primitives: Google released Gemini 4 Carbon at half the inference cost alongside Antigravity&#x27;s structured swarm primitives for parallel agent coordination across shared message boards.
-• Formal Verification of Signal Cryptography: DeepMind&#x27;s AlphaProof Code used automated reasoning in Lean to mathematically prove the implementation-level correctness of Signal&#x27;s cryptographic ratchets.
-• Massive Grok Application Leak: Security researchers discovered over 35,000 unauthenticated Grok-generated web apps publicly exposing sensitive SpaceX internal tooling and hospital ICU patient vitals.
-• Enterprise AI Security Divergence: Infrastructure architecture is splitting between mathematically verified microVM isolation and rapid agent deployments plagued by unvalidated credential blast radiuses.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Gemini 4 Carbon &amp; Swarm Primitives:</strong> Google released Gemini 4 Carbon at half the inference cost alongside Antigravity&#x27;s structured swarm primitives for parallel agent coordination across shared message boards.</li>
-  <li><strong>Formal Verification of Signal Cryptography:</strong> DeepMind&#x27;s AlphaProof Code used automated reasoning in Lean to mathematically prove the implementation-level correctness of Signal&#x27;s cryptographic ratchets.</li>
-  <li><strong>Massive Grok Application Leak:</strong> Security researchers discovered over 35,000 unauthenticated Grok-generated web apps publicly exposing sensitive SpaceX internal tooling and hospital ICU patient vitals.</li>
-  <li><strong>Enterprise AI Security Divergence:</strong> Infrastructure architecture is splitting between mathematically verified microVM isolation and rapid agent deployments plagued by unvalidated credential blast radiuses.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Gemini 4 Carbon &amp; Swarm Primitives: Google released Gemini 4 Carbon at half the inference cost alongside Antigravity&#x27;s structured swarm primitives for parallel agent coordination across shared message boards.
-• Formal Verification of Signal Cryptography: DeepMind&#x27;s AlphaProof Code used automated reasoning in Lean to mathematically prove the implementation-level correctness of Signal&#x27;s cryptographic ratchets.
-• Massive Grok Application Leak: Security researchers discovered over 35,000 unauthenticated Grok-generated web apps publicly exposing sensitive SpaceX internal tooling and hospital ICU patient vitals.
-• Enterprise AI Security Divergence: Infrastructure architecture is splitting between mathematically verified microVM isolation and rapid agent deployments plagued by unvalidated credential blast radiuses.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261112_tldr_3.mp3" length="2964214" type="audio/mpeg"/>
-      <guid isPermaLink="false">b680ae248a3d3796600620547602490c</guid>
-      <itunes:duration>185</itunes:duration>
-    </item>
-      <item>
       <title>Nvidia Shakeup, NYC Building Collapse, and Friday the 13th (1440)</title>
       <pubDate>Fri, 13 Nov 2026 06:15:56 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
@@ -1924,6 +1846,100 @@
       <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261211_tldr_3.mp3" length="2506102" type="audio/mpeg"/>
       <guid isPermaLink="false">1d8e9b452f2c43520caf0b80f0c29290</guid>
       <itunes:duration>157</itunes:duration>
+    </item>
+      <item>
+      <title>Immortal Jellyfish, an Ethical Hacker, and Restaurant Trends (1440)</title>
+      <pubDate>Sat, 12 Dec 2026 06:14:48 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• U.S. Stopgap Funding &amp; Court Ruling: The Senate passed a stopgap bill extending most federal funding through March 19, while a federal appeals court blocked the Pentagon from cutting Sen. Mark Kelly&#x27;s military retirement pay on First Amendment grounds.
+• Ukraine Conflict &amp; Ceasefire Talks: A car bomb in Kyiv killed a decorated Ukrainian general after deadly Russian strikes, while President Trump announced Vladimir Putin agreed to brief holiday ceasefires and a 3,404-person prisoner exchange.
+• Netflix World Cup Broadcast Deal: Netflix secured exclusive U.S. broadcast rights for the 2030 and 2034 Men&#x27;s World Cups with a $3.8 billion bid, beating out Amazon and Fox-Univision.
+• Immortal Jellyfish Aging Breakthrough: Biologists uncovered how the immortal jellyfish reverts to a juvenile state under stress by cutting its cell count eightfold via duplicate growth genes, potentially informing human aging research.
+• Women&#x27;s World Cup Draw: The U.S. women&#x27;s soccer team was grouped with Ireland, the Philippines, and Sweden in Brazil, setting up a rematch with the team that eliminated them on penalties in 2023.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>U.S. Stopgap Funding &amp; Court Ruling:</strong> The Senate passed a stopgap bill extending most federal funding through March 19, while a federal appeals court blocked the Pentagon from cutting Sen. Mark Kelly&#x27;s military retirement pay on First Amendment grounds.</li>
+  <li><strong>Ukraine Conflict &amp; Ceasefire Talks:</strong> A car bomb in Kyiv killed a decorated Ukrainian general after deadly Russian strikes, while President Trump announced Vladimir Putin agreed to brief holiday ceasefires and a 3,404-person prisoner exchange.</li>
+  <li><strong>Netflix World Cup Broadcast Deal:</strong> Netflix secured exclusive U.S. broadcast rights for the 2030 and 2034 Men&#x27;s World Cups with a $3.8 billion bid, beating out Amazon and Fox-Univision.</li>
+  <li><strong>Immortal Jellyfish Aging Breakthrough:</strong> Biologists uncovered how the immortal jellyfish reverts to a juvenile state under stress by cutting its cell count eightfold via duplicate growth genes, potentially informing human aging research.</li>
+  <li><strong>Women&#x27;s World Cup Draw:</strong> The U.S. women&#x27;s soccer team was grouped with Ireland, the Philippines, and Sweden in Brazil, setting up a rematch with the team that eliminated them on penalties in 2023.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• U.S. Stopgap Funding &amp; Court Ruling: The Senate passed a stopgap bill extending most federal funding through March 19, while a federal appeals court blocked the Pentagon from cutting Sen. Mark Kelly&#x27;s military retirement pay on First Amendment grounds.
+• Ukraine Conflict &amp; Ceasefire Talks: A car bomb in Kyiv killed a decorated Ukrainian general after deadly Russian strikes, while President Trump announced Vladimir Putin agreed to brief holiday ceasefires and a 3,404-person prisoner exchange.
+• Netflix World Cup Broadcast Deal: Netflix secured exclusive U.S. broadcast rights for the 2030 and 2034 Men&#x27;s World Cups with a $3.8 billion bid, beating out Amazon and Fox-Univision.
+• Immortal Jellyfish Aging Breakthrough: Biologists uncovered how the immortal jellyfish reverts to a juvenile state under stress by cutting its cell count eightfold via duplicate growth genes, potentially informing human aging research.
+• Women&#x27;s World Cup Draw: The U.S. women&#x27;s soccer team was grouped with Ireland, the Philippines, and Sweden in Brazil, setting up a rematch with the team that eliminated them on penalties in 2023.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261212_1440_1.mp3" length="2989558" type="audio/mpeg"/>
+      <guid isPermaLink="false">641e7e69ec16fda4ee9bf15673adc731</guid>
+      <itunes:duration>187</itunes:duration>
+    </item>
+      <item>
+      <title>Evening briefing · Fri, Dec 11 (SCIENCE_X)</title>
+      <pubDate>Sat, 12 Dec 2026 06:24:17 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Quantum Chaos Timekeeping: Researchers found that rapid state scrambling in chaotic quantum systems creates a dense, finely spaced ruler for high-precision quantum metrology.
+• Cryogenic Graphene Speed Limits: Lattice simulations show that cooling graphene below ten kelvin removes thermal jitter and imposes a strict electron transport ceiling for cryogenic nanoelectronics.
+• Chiral Gold Nanoparticle Imaging: Electron microscopy captured spiral grooves emerging on left- and right-handed gold nanoparticles, offering tighter fabrication control for optical sensors.
+• Light-Activated Protein Unfolding: X-ray probing recorded a light-sensing protein slowly unfolding upon illumination, giving bioengineers concrete structural timing data for custom biological switches.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Quantum Chaos Timekeeping:</strong> Researchers found that rapid state scrambling in chaotic quantum systems creates a dense, finely spaced ruler for high-precision quantum metrology.</li>
+  <li><strong>Cryogenic Graphene Speed Limits:</strong> Lattice simulations show that cooling graphene below ten kelvin removes thermal jitter and imposes a strict electron transport ceiling for cryogenic nanoelectronics.</li>
+  <li><strong>Chiral Gold Nanoparticle Imaging:</strong> Electron microscopy captured spiral grooves emerging on left- and right-handed gold nanoparticles, offering tighter fabrication control for optical sensors.</li>
+  <li><strong>Light-Activated Protein Unfolding:</strong> X-ray probing recorded a light-sensing protein slowly unfolding upon illumination, giving bioengineers concrete structural timing data for custom biological switches.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Quantum Chaos Timekeeping: Researchers found that rapid state scrambling in chaotic quantum systems creates a dense, finely spaced ruler for high-precision quantum metrology.
+• Cryogenic Graphene Speed Limits: Lattice simulations show that cooling graphene below ten kelvin removes thermal jitter and imposes a strict electron transport ceiling for cryogenic nanoelectronics.
+• Chiral Gold Nanoparticle Imaging: Electron microscopy captured spiral grooves emerging on left- and right-handed gold nanoparticles, offering tighter fabrication control for optical sensors.
+• Light-Activated Protein Unfolding: X-ray probing recorded a light-sensing protein slowly unfolding upon illumination, giving bioengineers concrete structural timing data for custom biological switches.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261212_science_x_2.mp3" length="2461179" type="audio/mpeg"/>
+      <guid isPermaLink="false">b3d1217eaa4e1e8ddea455ef8b7f8b42</guid>
+      <itunes:duration>154</itunes:duration>
+    </item>
+      <item>
+      <title>journalctl -xe: Anthropic Risk Uncertain &amp; 6GW Colossus 3 Approved (TLDR)</title>
+      <pubDate>Sat, 12 Dec 2026 06:27:11 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Code-Native &amp; Lean Agent Interfaces: Qwen-SVG unifies vision, language, and audio in editable executable code, while Perplexity&#x27;s Chromium-sandboxed text view outperforms screenshot-heavy browser tools.
+• Anthropic Risk &amp; Self-Improvement Gaps: Anthropic shifted its AI R&amp;D catastrophic risk status from low to uncertain as Gemini 4 Neon shows early self-improvement traits that Scale&#x27;s benchmark notes remain unreliable.
+• Gigawatt Data Center Constraints: SpaceX secured a 7-2 zoning vote for its $50B, 6GW Colossus 3 site in Arizona despite local opposition, while Nscale paused an 8GW Anthropic build in West Virginia amid Nvidia austerity.
+• AI-Assisted Go Retries in Production: Engineers reported via The New Stack that unreviewed AI-generated Go retry and backoff logic amplified a live payment outage under load.
+• Cloudsmith AI Skills Registry: Cloudsmith launched a versioned registry to host, cache, and govern agent skills and Claude plugins like auditable software dependencies.
+
+• AI &amp; Engineering Leadership Trends: A few lines of Go made a payment outage worse. The clue was in the timing. (The New Stack) https://thenewstack.io/ai-go-payment-outage/
+• AI &amp; Engineering Leadership Trends: Cloudsmith Launches AI Skills Registry for Agent Skills Governance (InfoQ) https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Code-Native &amp; Lean Agent Interfaces:</strong> Qwen-SVG unifies vision, language, and audio in editable executable code, while Perplexity&#x27;s Chromium-sandboxed text view outperforms screenshot-heavy browser tools.</li>
+  <li><strong>Anthropic Risk &amp; Self-Improvement Gaps:</strong> Anthropic shifted its AI R&amp;D catastrophic risk status from low to uncertain as Gemini 4 Neon shows early self-improvement traits that Scale&#x27;s benchmark notes remain unreliable.</li>
+  <li><strong>Gigawatt Data Center Constraints:</strong> SpaceX secured a 7-2 zoning vote for its $50B, 6GW Colossus 3 site in Arizona despite local opposition, while Nscale paused an 8GW Anthropic build in West Virginia amid Nvidia austerity.</li>
+  <li><strong>AI-Assisted Go Retries in Production:</strong> Engineers reported via The New Stack that unreviewed AI-generated Go retry and backoff logic amplified a live payment outage under load.</li>
+  <li><strong>Cloudsmith AI Skills Registry:</strong> Cloudsmith launched a versioned registry to host, cache, and govern agent skills and Claude plugins like auditable software dependencies.</li>
+</ul>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: A few lines of Go made a payment outage worse. The clue was in the timing. (The New Stack) <a href="https://thenewstack.io/ai-go-payment-outage/">https://thenewstack.io/ai-go-payment-outage/</a></li>
+  <li>AI &amp; Engineering Leadership Trends: Cloudsmith Launches AI Skills Registry for Agent Skills Governance (InfoQ) <a href="https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/">https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Code-Native &amp; Lean Agent Interfaces: Qwen-SVG unifies vision, language, and audio in editable executable code, while Perplexity&#x27;s Chromium-sandboxed text view outperforms screenshot-heavy browser tools.
+• Anthropic Risk &amp; Self-Improvement Gaps: Anthropic shifted its AI R&amp;D catastrophic risk status from low to uncertain as Gemini 4 Neon shows early self-improvement traits that Scale&#x27;s benchmark notes remain unreliable.
+• Gigawatt Data Center Constraints: SpaceX secured a 7-2 zoning vote for its $50B, 6GW Colossus 3 site in Arizona despite local opposition, while Nscale paused an 8GW Anthropic build in West Virginia amid Nvidia austerity.
+• AI-Assisted Go Retries in Production: Engineers reported via The New Stack that unreviewed AI-generated Go retry and backoff logic amplified a live payment outage under load.
+• Cloudsmith AI Skills Registry: Cloudsmith launched a versioned registry to host, cache, and govern agent skills and Claude plugins like auditable software dependencies.
+
+• AI &amp; Engineering Leadership Trends: A few lines of Go made a payment outage worse. The clue was in the timing. (The New Stack) https://thenewstack.io/ai-go-payment-outage/
+• AI &amp; Engineering Leadership Trends: Cloudsmith Launches AI Skills Registry for Agent Skills Governance (InfoQ) https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261212_tldr_3.mp3" length="3161974" type="audio/mpeg"/>
+      <guid isPermaLink="false">2bebc76361ac13d897a51d5f6dc9bfe5</guid>
+      <itunes:duration>198</itunes:duration>
     </item>
   </channel>
 </rss>
