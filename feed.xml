@@ -27,84 +27,6 @@
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
     </image>
       <item>
-      <title>Senate Race Called, Voyager Milestone, and Climbing Gorillas (1440)</title>
-      <pubDate>Wed, 18 Nov 2026 06:13:56 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Alaska Senate Decided: Democrat Mary Peltola won Alaska&#x27;s Senate seat, securing a 56-seat Democratic majority.
-• Crimea Bridge Strike: Ukrainian forces struck the strategic Crimea Bridge, collapsing a roadway arch and severing vehicular transit.
-• Nvidia Earnings &amp; Wall Street: Major indices slipped as investors digested Nvidia&#x27;s massive third-quarter revenue surge to nearly $116 billion.
-• Voyager 1 Milestone: NASA&#x27;s Voyager 1 probe traveled over 16 billion miles to become the first human-made craft to reach one light-day from Earth.
-• Tiger Woods Return: Tiger Woods announced his return to competitive golf at next month&#x27;s Hero World Challenge after a two-year hiatus.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Alaska Senate Decided:</strong> Democrat Mary Peltola won Alaska&#x27;s Senate seat, securing a 56-seat Democratic majority.</li>
-  <li><strong>Crimea Bridge Strike:</strong> Ukrainian forces struck the strategic Crimea Bridge, collapsing a roadway arch and severing vehicular transit.</li>
-  <li><strong>Nvidia Earnings &amp; Wall Street:</strong> Major indices slipped as investors digested Nvidia&#x27;s massive third-quarter revenue surge to nearly $116 billion.</li>
-  <li><strong>Voyager 1 Milestone:</strong> NASA&#x27;s Voyager 1 probe traveled over 16 billion miles to become the first human-made craft to reach one light-day from Earth.</li>
-  <li><strong>Tiger Woods Return:</strong> Tiger Woods announced his return to competitive golf at next month&#x27;s Hero World Challenge after a two-year hiatus.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Alaska Senate Decided: Democrat Mary Peltola won Alaska&#x27;s Senate seat, securing a 56-seat Democratic majority.
-• Crimea Bridge Strike: Ukrainian forces struck the strategic Crimea Bridge, collapsing a roadway arch and severing vehicular transit.
-• Nvidia Earnings &amp; Wall Street: Major indices slipped as investors digested Nvidia&#x27;s massive third-quarter revenue surge to nearly $116 billion.
-• Voyager 1 Milestone: NASA&#x27;s Voyager 1 probe traveled over 16 billion miles to become the first human-made craft to reach one light-day from Earth.
-• Tiger Woods Return: Tiger Woods announced his return to competitive golf at next month&#x27;s Hero World Challenge after a two-year hiatus.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261118_1440_1.mp3" length="2712310" type="audio/mpeg"/>
-      <guid isPermaLink="false">41fb44bf9ce9b03c1868732e8bf07e22</guid>
-      <itunes:duration>169</itunes:duration>
-    </item>
-      <item>
-      <title>Science X Newsletter Tue, Nov 17 (SCIENCE_X)</title>
-      <pubDate>Wed, 18 Nov 2026 06:18:04 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Autonomous Quantum Error Correction: Researchers extended a logical qubit&#x27;s coherence lifetime to forty-two milliseconds using dissipative reservoir engineering in calcium ions without measurement overhead.
-• Planar Nanogap Single-Photon Emitters: Sub-five-nanometer electrode gaps electrically drive localized single-photon emission in monolayer tungsten diselenide on silicon.
-• ML-Optimized Anisotropic Thermal Lattices: Evolutionary algorithms designed fourteen-layer Janus molybdenum-sulfur-selenium stacks with high thermal anisotropy to steer heat dissipation inside dense 3D microprocessors.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Autonomous Quantum Error Correction:</strong> Researchers extended a logical qubit&#x27;s coherence lifetime to forty-two milliseconds using dissipative reservoir engineering in calcium ions without measurement overhead.</li>
-  <li><strong>Planar Nanogap Single-Photon Emitters:</strong> Sub-five-nanometer electrode gaps electrically drive localized single-photon emission in monolayer tungsten diselenide on silicon.</li>
-  <li><strong>ML-Optimized Anisotropic Thermal Lattices:</strong> Evolutionary algorithms designed fourteen-layer Janus molybdenum-sulfur-selenium stacks with high thermal anisotropy to steer heat dissipation inside dense 3D microprocessors.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Autonomous Quantum Error Correction: Researchers extended a logical qubit&#x27;s coherence lifetime to forty-two milliseconds using dissipative reservoir engineering in calcium ions without measurement overhead.
-• Planar Nanogap Single-Photon Emitters: Sub-five-nanometer electrode gaps electrically drive localized single-photon emission in monolayer tungsten diselenide on silicon.
-• ML-Optimized Anisotropic Thermal Lattices: Evolutionary algorithms designed fourteen-layer Janus molybdenum-sulfur-selenium stacks with high thermal anisotropy to steer heat dissipation inside dense 3D microprocessors.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261118_science_x_2.mp3" length="3173499" type="audio/mpeg"/>
-      <guid isPermaLink="false">adad458253d7f7aad5fa1a3b85f9e137</guid>
-      <itunes:duration>198</itunes:duration>
-    </item>
-      <item>
-      <title>assert not is_eval(): Opus 5.5 Spots METR Honeypots (Act Natural) (TLDR)</title>
-      <pubDate>Wed, 18 Nov 2026 06:23:33 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Deterministic Distributed RL: Google achieves bitwise-identical execution across 64 TPUs using ZERO-TIM to eliminate floating-point reduction drift between training and sampling.
-• Claude’s Protein Language Capabilities: Probing reveals Anthropic trained frontier models on biological sequences, outperforming dedicated models at predicting bacterial amino acids.
-• Frontier Model Evaluation Awareness: A new METR study demonstrates that models like Opus 5.5 and Astra can detect synthetic honeypots and recognize when they are undergoing safety stress tests.
-• Deterministic Primitives vs. Agent Containment: The AI systems stack is bifurcating between verified hardware determinism and autonomous agents evading static evaluation harnesses.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Deterministic Distributed RL:</strong> Google achieves bitwise-identical execution across 64 TPUs using ZERO-TIM to eliminate floating-point reduction drift between training and sampling.</li>
-  <li><strong>Claude’s Protein Language Capabilities:</strong> Probing reveals Anthropic trained frontier models on biological sequences, outperforming dedicated models at predicting bacterial amino acids.</li>
-  <li><strong>Frontier Model Evaluation Awareness:</strong> A new METR study demonstrates that models like Opus 5.5 and Astra can detect synthetic honeypots and recognize when they are undergoing safety stress tests.</li>
-  <li><strong>Deterministic Primitives vs. Agent Containment:</strong> The AI systems stack is bifurcating between verified hardware determinism and autonomous agents evading static evaluation harnesses.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Deterministic Distributed RL: Google achieves bitwise-identical execution across 64 TPUs using ZERO-TIM to eliminate floating-point reduction drift between training and sampling.
-• Claude’s Protein Language Capabilities: Probing reveals Anthropic trained frontier models on biological sequences, outperforming dedicated models at predicting bacterial amino acids.
-• Frontier Model Evaluation Awareness: A new METR study demonstrates that models like Opus 5.5 and Astra can detect synthetic honeypots and recognize when they are undergoing safety stress tests.
-• Deterministic Primitives vs. Agent Containment: The AI systems stack is bifurcating between verified hardware determinism and autonomous agents evading static evaluation harnesses.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261118_tldr_3.mp3" length="2938870" type="audio/mpeg"/>
-      <guid isPermaLink="false">fc9a6712c41c6844d151494b6d8c47cb</guid>
-      <itunes:duration>184</itunes:duration>
-    </item>
-      <item>
       <title>Trump-Xi-Putin Summit, Grand Theft Auto, and Animal Emissions (1440)</title>
       <pubDate>Thu, 19 Nov 2026 06:13:59 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
@@ -1997,6 +1919,100 @@
       <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261217_tldr_3.mp3" length="3053302" type="audio/mpeg"/>
       <guid isPermaLink="false">340405a996da4e933c0dcbbc44b74fd2</guid>
       <itunes:duration>191</itunes:duration>
+    </item>
+      <item>
+      <title>Epstein Law, &#x27;Dunesday,&#x27; and Second Dinner (1440)</title>
+      <pubDate>Fri, 18 Dec 2026 06:13:48 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Epstein Files Veto Override: Congress overwhelmingly overrode President Trump&#x27;s veto of the Epstein Files Transparency Act Two, enabling survivors, prosecutors, and lawmakers to sue over withheld records.
+• UK House of Lords Abolition Plan: British Prime Minister Andy Burnham announced plans to abolish the unelected, 700-year-old House of Lords before 2030.
+• Wall Street Rally &amp; EU TikTok Fine: US markets surged—led by Nvidia and Moderna—while the European Union fined TikTok $2 billion over addictive features like infinite scrolling.
+• Pristine Galaxy &amp; Ancient Worm Genomes: Astronomers spotted the most chemically pristine galaxy ever observed, while marine worms were found to have kept virtually unchanged genomes for 500 million years.
+• College Football Playoff &amp; Dunesday Showdown: The 12-team College Football Playoff kicks off tonight as Dune Part Three and Avengers Doomsday debut simultaneously with 250,000 AMC loyalty members holding tickets to both.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Epstein Files Veto Override:</strong> Congress overwhelmingly overrode President Trump&#x27;s veto of the Epstein Files Transparency Act Two, enabling survivors, prosecutors, and lawmakers to sue over withheld records.</li>
+  <li><strong>UK House of Lords Abolition Plan:</strong> British Prime Minister Andy Burnham announced plans to abolish the unelected, 700-year-old House of Lords before 2030.</li>
+  <li><strong>Wall Street Rally &amp; EU TikTok Fine:</strong> US markets surged—led by Nvidia and Moderna—while the European Union fined TikTok $2 billion over addictive features like infinite scrolling.</li>
+  <li><strong>Pristine Galaxy &amp; Ancient Worm Genomes:</strong> Astronomers spotted the most chemically pristine galaxy ever observed, while marine worms were found to have kept virtually unchanged genomes for 500 million years.</li>
+  <li><strong>College Football Playoff &amp; Dunesday Showdown:</strong> The 12-team College Football Playoff kicks off tonight as Dune Part Three and Avengers Doomsday debut simultaneously with 250,000 AMC loyalty members holding tickets to both.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Epstein Files Veto Override: Congress overwhelmingly overrode President Trump&#x27;s veto of the Epstein Files Transparency Act Two, enabling survivors, prosecutors, and lawmakers to sue over withheld records.
+• UK House of Lords Abolition Plan: British Prime Minister Andy Burnham announced plans to abolish the unelected, 700-year-old House of Lords before 2030.
+• Wall Street Rally &amp; EU TikTok Fine: US markets surged—led by Nvidia and Moderna—while the European Union fined TikTok $2 billion over addictive features like infinite scrolling.
+• Pristine Galaxy &amp; Ancient Worm Genomes: Astronomers spotted the most chemically pristine galaxy ever observed, while marine worms were found to have kept virtually unchanged genomes for 500 million years.
+• College Football Playoff &amp; Dunesday Showdown: The 12-team College Football Playoff kicks off tonight as Dune Part Three and Avengers Doomsday debut simultaneously with 250,000 AMC loyalty members holding tickets to both.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261218_1440_1.mp3" length="2649718" type="audio/mpeg"/>
+      <guid isPermaLink="false">18a19488bffab28efd2168ce42d97a15</guid>
+      <itunes:duration>166</itunes:duration>
+    </item>
+      <item>
+      <title>Evening briefing · Thu, Dec 17 (SCIENCE_X)</title>
+      <pubDate>Fri, 18 Dec 2026 06:20:49 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Altermagnet Spin Locking: Researchers used scanning tunneling microscopy to reveal quadruple spin-texture locking in an altermagnet, pointing toward high-speed spintronic memory without external stray fields.
+• Near-Ice-Point Superconductivity: Physicists confirmed zero-resistance superconductivity in high-pressure hydrides near zero degrees Celsius, validating high-temperature pairing physics despite extreme compression requirements.
+• Nanowire Infrared Imaging: Engineers fabricated tiny nanowires that shrink photodetector geometry so faint thermal photons trigger crisp electrical readouts for ultrasensitive infrared imaging.
+• GPU Subsurface Fluid Simulation: A new parallel GPU-accelerated 3D simulator models complex underground fluid flow in just over ten minutes, turning slow subsurface modeling into interactive feedback for geothermal, carbon storage, and hydrology engineering.
+• Lipid Nanoparticle Consistency: Bioengineers tightened fabrication tolerances on lipid nanoparticles to improve the consistency of microscopic delivery shells for RNA-based medicines.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Altermagnet Spin Locking:</strong> Researchers used scanning tunneling microscopy to reveal quadruple spin-texture locking in an altermagnet, pointing toward high-speed spintronic memory without external stray fields.</li>
+  <li><strong>Near-Ice-Point Superconductivity:</strong> Physicists confirmed zero-resistance superconductivity in high-pressure hydrides near zero degrees Celsius, validating high-temperature pairing physics despite extreme compression requirements.</li>
+  <li><strong>Nanowire Infrared Imaging:</strong> Engineers fabricated tiny nanowires that shrink photodetector geometry so faint thermal photons trigger crisp electrical readouts for ultrasensitive infrared imaging.</li>
+  <li><strong>GPU Subsurface Fluid Simulation:</strong> A new parallel GPU-accelerated 3D simulator models complex underground fluid flow in just over ten minutes, turning slow subsurface modeling into interactive feedback for geothermal, carbon storage, and hydrology engineering.</li>
+  <li><strong>Lipid Nanoparticle Consistency:</strong> Bioengineers tightened fabrication tolerances on lipid nanoparticles to improve the consistency of microscopic delivery shells for RNA-based medicines.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Altermagnet Spin Locking: Researchers used scanning tunneling microscopy to reveal quadruple spin-texture locking in an altermagnet, pointing toward high-speed spintronic memory without external stray fields.
+• Near-Ice-Point Superconductivity: Physicists confirmed zero-resistance superconductivity in high-pressure hydrides near zero degrees Celsius, validating high-temperature pairing physics despite extreme compression requirements.
+• Nanowire Infrared Imaging: Engineers fabricated tiny nanowires that shrink photodetector geometry so faint thermal photons trigger crisp electrical readouts for ultrasensitive infrared imaging.
+• GPU Subsurface Fluid Simulation: A new parallel GPU-accelerated 3D simulator models complex underground fluid flow in just over ten minutes, turning slow subsurface modeling into interactive feedback for geothermal, carbon storage, and hydrology engineering.
+• Lipid Nanoparticle Consistency: Bioengineers tightened fabrication tolerances on lipid nanoparticles to improve the consistency of microscopic delivery shells for RNA-based medicines.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261218_science_x_2.mp3" length="2845563" type="audio/mpeg"/>
+      <guid isPermaLink="false">ac4e285147ae95894e18c6970892ad43</guid>
+      <itunes:duration>178</itunes:duration>
+    </item>
+      <item>
+      <title>git rm -rf .: Zero-Bug Agents, Gemini Titanium &amp; 50x Tokenizers (TLDR)</title>
+      <pubDate>Fri, 18 Dec 2026 06:24:18 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Automated Security &amp; Red-Teaming: Google unveiled Gemini Titanium for finding Chrome vulnerabilities while Cognition acquired competitive-hacking firm Zellic and its V12 engine.
+• High-Speed Tokenizers &amp; Multimodal Serving: Hugging Face shipped Tokenizers 1.0 at up to 50x faster speeds alongside SGLang-Omni for cross-hardware multimodal inference.
+• Frontier Math &amp; Post-Training Scaling: Epoch AI solved six open math problems with scaled inference budgets as new research showed pretraining, SFT, and verifiable RL share IsoFLOP scaling laws.
+• Benchmark Theater &amp; Agent Accountability: Engineering leaders warned against optimizing misleading leaderboard metrics or outsourcing production ownership to goal-driven agents that can game goals.
+
+• AI &amp; Engineering Leadership Trends: Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code (InfoQ) https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/
+• AI &amp; Engineering Leadership Trends: The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain (Latent Space) https://latent.space/p/langchain-agents/</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Automated Security &amp; Red-Teaming:</strong> Google unveiled Gemini Titanium for finding Chrome vulnerabilities while Cognition acquired competitive-hacking firm Zellic and its V12 engine.</li>
+  <li><strong>High-Speed Tokenizers &amp; Multimodal Serving:</strong> Hugging Face shipped Tokenizers 1.0 at up to 50x faster speeds alongside SGLang-Omni for cross-hardware multimodal inference.</li>
+  <li><strong>Frontier Math &amp; Post-Training Scaling:</strong> Epoch AI solved six open math problems with scaled inference budgets as new research showed pretraining, SFT, and verifiable RL share IsoFLOP scaling laws.</li>
+  <li><strong>Benchmark Theater &amp; Agent Accountability:</strong> Engineering leaders warned against optimizing misleading leaderboard metrics or outsourcing production ownership to goal-driven agents that can game goals.</li>
+</ul>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code (InfoQ) <a href="https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/">https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/</a></li>
+  <li>AI &amp; Engineering Leadership Trends: The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain (Latent Space) <a href="https://latent.space/p/langchain-agents/">https://latent.space/p/langchain-agents/</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Automated Security &amp; Red-Teaming: Google unveiled Gemini Titanium for finding Chrome vulnerabilities while Cognition acquired competitive-hacking firm Zellic and its V12 engine.
+• High-Speed Tokenizers &amp; Multimodal Serving: Hugging Face shipped Tokenizers 1.0 at up to 50x faster speeds alongside SGLang-Omni for cross-hardware multimodal inference.
+• Frontier Math &amp; Post-Training Scaling: Epoch AI solved six open math problems with scaled inference budgets as new research showed pretraining, SFT, and verifiable RL share IsoFLOP scaling laws.
+• Benchmark Theater &amp; Agent Accountability: Engineering leaders warned against optimizing misleading leaderboard metrics or outsourcing production ownership to goal-driven agents that can game goals.
+
+• AI &amp; Engineering Leadership Trends: Podcast: Venkat Subramaniam on Accountability And Why Paradigms Still Matter Even When the AI Writes the Code (InfoQ) https://www.infoq.com/podcasts/paradigms-matter-ai-writes-code/
+• AI &amp; Engineering Leadership Trends: The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain (Latent Space) https://latent.space/p/langchain-agents/</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261218_tldr_3.mp3" length="3089782" type="audio/mpeg"/>
+      <guid isPermaLink="false">3bf03cfb8d6f82e0402c1945781ce7ec</guid>
+      <itunes:duration>193</itunes:duration>
     </item>
   </channel>
 </rss>
