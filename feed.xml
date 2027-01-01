@@ -27,87 +27,6 @@
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
     </image>
       <item>
-      <title>Warren Buffett Dies, Jensen Huang Testifies, and Color of the Year (1440)</title>
-      <pubDate>Wed, 02 Dec 2026 06:13:14 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Warren Buffett&#x27;s Passing: Berkshire Hathaway leader Warren Buffett died at 96 after building a trillion-dollar empire.
-• Jensen Huang Testimony: Nvidia&#x27;s CEO denied sharing sensitive data during an alleged affair in closed-door testimony while opposing strict chip export limits.
-• Market &amp; Economic Gains: U.S. stocks climbed as October job openings hit a two-and-a-half-year high of 7.7 million and Cyber Monday sales reached a record $15.6 billion.
-• Ebola Vaccine &amp; AI Findings: Researchers in Congo launched first-ever vaccine trials for a deadly Ebola strain, while an Anthropic AI model found a theoretical flaw in quantum-resistant encryption.
-• Michael Caine &amp; MLB Labor: Acclaimed British actor Michael Caine died at 93, and MLB faces a likely lockout as owners push for a salary cap amid an expiring labor deal.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Warren Buffett&#x27;s Passing:</strong> Berkshire Hathaway leader Warren Buffett died at 96 after building a trillion-dollar empire.</li>
-  <li><strong>Jensen Huang Testimony:</strong> Nvidia&#x27;s CEO denied sharing sensitive data during an alleged affair in closed-door testimony while opposing strict chip export limits.</li>
-  <li><strong>Market &amp; Economic Gains:</strong> U.S. stocks climbed as October job openings hit a two-and-a-half-year high of 7.7 million and Cyber Monday sales reached a record $15.6 billion.</li>
-  <li><strong>Ebola Vaccine &amp; AI Findings:</strong> Researchers in Congo launched first-ever vaccine trials for a deadly Ebola strain, while an Anthropic AI model found a theoretical flaw in quantum-resistant encryption.</li>
-  <li><strong>Michael Caine &amp; MLB Labor:</strong> Acclaimed British actor Michael Caine died at 93, and MLB faces a likely lockout as owners push for a salary cap amid an expiring labor deal.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Warren Buffett&#x27;s Passing: Berkshire Hathaway leader Warren Buffett died at 96 after building a trillion-dollar empire.
-• Jensen Huang Testimony: Nvidia&#x27;s CEO denied sharing sensitive data during an alleged affair in closed-door testimony while opposing strict chip export limits.
-• Market &amp; Economic Gains: U.S. stocks climbed as October job openings hit a two-and-a-half-year high of 7.7 million and Cyber Monday sales reached a record $15.6 billion.
-• Ebola Vaccine &amp; AI Findings: Researchers in Congo launched first-ever vaccine trials for a deadly Ebola strain, while an Anthropic AI model found a theoretical flaw in quantum-resistant encryption.
-• Michael Caine &amp; MLB Labor: Acclaimed British actor Michael Caine died at 93, and MLB faces a likely lockout as owners push for a salary cap amid an expiring labor deal.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261202_1440_1.mp3" length="2804854" type="audio/mpeg"/>
-      <guid isPermaLink="false">d1ffc67b1ca9eb3999f921ce99ee7fa1</guid>
-      <itunes:duration>175</itunes:duration>
-    </item>
-      <item>
-      <title>Evening briefing · Tue, Dec 1 (SCIENCE_X)</title>
-      <pubDate>Wed, 02 Dec 2026 06:25:55 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Wireless Coding for Quantum Error Correction: Researchers applied classical wireless communications error-correction algorithms in simulations to protect fragile qubits while reducing physical qubit overhead.
-• Dynamic Optical Meta-Atoms for Flashing Holograms: Scientists demonstrated a rapidly switching, sub-wavelength optical meta-atom metasurface that enables solid-state beam steering, lidar, and ultra-thin AR optics without bulky mechanical modulators.
-• Cellular Membrane Simulations Toward a Virtual Cell: Computational biologists are modeling lipid bilayer physics—flexing, signaling, and molecular transport—to build a predictive software testbed for drug delivery and synthetic biology.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Wireless Coding for Quantum Error Correction:</strong> Researchers applied classical wireless communications error-correction algorithms in simulations to protect fragile qubits while reducing physical qubit overhead.</li>
-  <li><strong>Dynamic Optical Meta-Atoms for Flashing Holograms:</strong> Scientists demonstrated a rapidly switching, sub-wavelength optical meta-atom metasurface that enables solid-state beam steering, lidar, and ultra-thin AR optics without bulky mechanical modulators.</li>
-  <li><strong>Cellular Membrane Simulations Toward a Virtual Cell:</strong> Computational biologists are modeling lipid bilayer physics—flexing, signaling, and molecular transport—to build a predictive software testbed for drug delivery and synthetic biology.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Wireless Coding for Quantum Error Correction: Researchers applied classical wireless communications error-correction algorithms in simulations to protect fragile qubits while reducing physical qubit overhead.
-• Dynamic Optical Meta-Atoms for Flashing Holograms: Scientists demonstrated a rapidly switching, sub-wavelength optical meta-atom metasurface that enables solid-state beam steering, lidar, and ultra-thin AR optics without bulky mechanical modulators.
-• Cellular Membrane Simulations Toward a Virtual Cell: Computational biologists are modeling lipid bilayer physics—flexing, signaling, and molecular transport—to build a predictive software testbed for drug delivery and synthetic biology.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261202_science_x_2.mp3" length="2894331" type="audio/mpeg"/>
-      <guid isPermaLink="false">bea13a591f9d1d250a119377b15509de</guid>
-      <itunes:duration>181</itunes:duration>
-    </item>
-      <item>
-      <title>gpg -e prompt.txt: Belfort Encrypts Llama While Anthropic Hits Pause (60 Days) (TLDR)</title>
-      <pubDate>Wed, 02 Dec 2026 06:29:38 +0000</pubDate>
-      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
-      <description>In this episode:
-• Frontier Lab Safety Pauses: Anthropic delayed pretraining its next model by two months and called for a 60-to-90-day pause, while OpenAI proposed capability limits and shared pretraining perplexity reporting.
-• Floodgates Speculative Decoding: A new self-speculative decoding method uses masked suffix tokens and LoRA to draft in parallel on looped language models for up to 7.5x lossless acceleration.
-• Encrypted Inference &amp; Automated Bug Hunting: Belfort’s Bel-0 runs Llama 3.1 8B entirely on encrypted data, while Amazon’s Project C2 paired LLMs with automated reasoning to find 800 rare bugs across 22 open-source projects.
-• OpenRouter Spend Shift &amp; Weight Synthesis: Google surpassed Anthropic in OpenRouter spend as Gemini Neon 4 debuted and demonstrated synthesizing over 97% of a small language model’s weights directly from text statistics.
-• Cursor Rebrands to Grok Build: Cursor has officially rebranded as Grok Build to power SpaceX’s terminal agent interface, asking teams to tag at-Build starting December 7.</description>
-      <content:encoded><![CDATA[<p>In this episode:</p>
-<ul>
-  <li><strong>Frontier Lab Safety Pauses:</strong> Anthropic delayed pretraining its next model by two months and called for a 60-to-90-day pause, while OpenAI proposed capability limits and shared pretraining perplexity reporting.</li>
-  <li><strong>Floodgates Speculative Decoding:</strong> A new self-speculative decoding method uses masked suffix tokens and LoRA to draft in parallel on looped language models for up to 7.5x lossless acceleration.</li>
-  <li><strong>Encrypted Inference &amp; Automated Bug Hunting:</strong> Belfort’s Bel-0 runs Llama 3.1 8B entirely on encrypted data, while Amazon’s Project C2 paired LLMs with automated reasoning to find 800 rare bugs across 22 open-source projects.</li>
-  <li><strong>OpenRouter Spend Shift &amp; Weight Synthesis:</strong> Google surpassed Anthropic in OpenRouter spend as Gemini Neon 4 debuted and demonstrated synthesizing over 97% of a small language model’s weights directly from text statistics.</li>
-  <li><strong>Cursor Rebrands to Grok Build:</strong> Cursor has officially rebranded as Grok Build to power SpaceX’s terminal agent interface, asking teams to tag at-Build starting December 7.</li>
-</ul>]]></content:encoded>
-      <itunes:summary>In this episode:
-• Frontier Lab Safety Pauses: Anthropic delayed pretraining its next model by two months and called for a 60-to-90-day pause, while OpenAI proposed capability limits and shared pretraining perplexity reporting.
-• Floodgates Speculative Decoding: A new self-speculative decoding method uses masked suffix tokens and LoRA to draft in parallel on looped language models for up to 7.5x lossless acceleration.
-• Encrypted Inference &amp; Automated Bug Hunting: Belfort’s Bel-0 runs Llama 3.1 8B entirely on encrypted data, while Amazon’s Project C2 paired LLMs with automated reasoning to find 800 rare bugs across 22 open-source projects.
-• OpenRouter Spend Shift &amp; Weight Synthesis: Google surpassed Anthropic in OpenRouter spend as Gemini Neon 4 debuted and demonstrated synthesizing over 97% of a small language model’s weights directly from text statistics.
-• Cursor Rebrands to Grok Build: Cursor has officially rebranded as Grok Build to power SpaceX’s terminal agent interface, asking teams to tag at-Build starting December 7.</itunes:summary>
-      <itunes:author>Daily Brief Team</itunes:author>
-      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261202_tldr_3.mp3" length="2460022" type="audio/mpeg"/>
-      <guid isPermaLink="false">d2ff157d8f6ab22471e7872f00a132a0</guid>
-      <itunes:duration>154</itunes:duration>
-    </item>
-      <item>
       <title>Assault Weapons Bans, Animal Crossings, and a New Barbie (1440)</title>
       <pubDate>Thu, 03 Dec 2026 06:13:30 +0000</pubDate>
       <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
@@ -2493,6 +2412,113 @@
       <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20261231_tldr_3.mp3" length="3049547" type="audio/mpeg"/>
       <guid isPermaLink="false">c0a4f96839b166fd8132817118fd64a6</guid>
       <itunes:duration>191</itunes:duration>
+    </item>
+      <item>
+      <title>The Best of Humankind in 2026 (1440)</title>
+      <pubDate>Fri, 01 Jan 2027 06:11:02 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• U.S. Strikes Havana Port: American F-35 strikes led Cuba to cut diplomatic ties and prompted an emergency UN Security Council session.
+• Russia-Ukraine Holiday Ceasefires: U.S.-led talks produced three 48-hour ceasefires, though deadly Russian strikes preceded the first.
+• Markets and Inflation: Stocks rallied on an extended U.S.-China trade truce before slipping, while the Fed&#x27;s preferred inflation gauge was up 3.8%.
+• Health Advances: An Alzheimer&#x27;s blood test improves diagnosis, and a popular story told of a 12-year-old hearing clearly through a cochlear implant.
+• Feel-Good Music Stories: A first grader sang with Wynton Marsalis&#x27;s orchestra, and an 8-year-old&#x27;s paper-airplane song request led to a gift from Taylor Swift.</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>U.S. Strikes Havana Port:</strong> American F-35 strikes led Cuba to cut diplomatic ties and prompted an emergency UN Security Council session.</li>
+  <li><strong>Russia-Ukraine Holiday Ceasefires:</strong> U.S.-led talks produced three 48-hour ceasefires, though deadly Russian strikes preceded the first.</li>
+  <li><strong>Markets and Inflation:</strong> Stocks rallied on an extended U.S.-China trade truce before slipping, while the Fed&#x27;s preferred inflation gauge was up 3.8%.</li>
+  <li><strong>Health Advances:</strong> An Alzheimer&#x27;s blood test improves diagnosis, and a popular story told of a 12-year-old hearing clearly through a cochlear implant.</li>
+  <li><strong>Feel-Good Music Stories:</strong> A first grader sang with Wynton Marsalis&#x27;s orchestra, and an 8-year-old&#x27;s paper-airplane song request led to a gift from Taylor Swift.</li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• U.S. Strikes Havana Port: American F-35 strikes led Cuba to cut diplomatic ties and prompted an emergency UN Security Council session.
+• Russia-Ukraine Holiday Ceasefires: U.S.-led talks produced three 48-hour ceasefires, though deadly Russian strikes preceded the first.
+• Markets and Inflation: Stocks rallied on an extended U.S.-China trade truce before slipping, while the Fed&#x27;s preferred inflation gauge was up 3.8%.
+• Health Advances: An Alzheimer&#x27;s blood test improves diagnosis, and a popular story told of a 12-year-old hearing clearly through a cochlear implant.
+• Feel-Good Music Stories: A first grader sang with Wynton Marsalis&#x27;s orchestra, and an 8-year-old&#x27;s paper-airplane song request led to a gift from Taylor Swift.</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20270101_1440_1.mp3" length="2799605" type="audio/mpeg"/>
+      <guid isPermaLink="false">ad4b5d44771b0b38aef2183c9beacbeb</guid>
+      <itunes:duration>175</itunes:duration>
+    </item>
+      <item>
+      <title>renice -n -20 security: Anthropic Shifts Staff &amp; LLaDA Drafts Tokens (Root Required) (TLDR)</title>
+      <pubDate>Fri, 01 Jan 2027 06:12:50 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• Parallel Token Drafting: Ant Group reports LLaDA3.0-Air-Preview ran 3.27x as fast on general tasks as one-token-at-a-time generation, with no separate draft model.
+• Box-Folding Endurance: Xiaomi says XR-2 robots folded 3,294 boxes in a 20-hour factory run, while a separate napkin-folding machine ran unattended at about 60% of human pace.
+• Anthropic Security Reshuffle: Anthropic says it moved some top capabilities staff to security and broadly supports tying AI R&amp;D compute to security milestones.
+• Verifying Agent Work: One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.
+• Malicious Agent Skills: JFrog found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer, according to InfoQ.
+
+• AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) https://www.infoq.com/news/2027/01/malicious-skills-infostealer/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>Parallel Token Drafting:</strong> Ant Group reports LLaDA3.0-Air-Preview ran 3.27x as fast on general tasks as one-token-at-a-time generation, with no separate draft model.</li>
+  <li><strong>Box-Folding Endurance:</strong> Xiaomi says XR-2 robots folded 3,294 boxes in a 20-hour factory run, while a separate napkin-folding machine ran unattended at about 60% of human pace.</li>
+  <li><strong>Anthropic Security Reshuffle:</strong> Anthropic says it moved some top capabilities staff to security and broadly supports tying AI R&amp;D compute to security milestones.</li>
+  <li><strong>Verifying Agent Work:</strong> One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.</li>
+  <li><strong>Malicious Agent Skills:</strong> JFrog found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer, according to InfoQ.</li>
+</ul>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) <a href="https://www.infoq.com/news/2027/01/malicious-skills-infostealer/">https://www.infoq.com/news/2027/01/malicious-skills-infostealer/</a></li>
+  <li>AI &amp; Engineering Leadership Trends, monthly report: <a href="http://192.168.68.112:3003/2027-01-01-tech-trends.html">http://192.168.68.112:3003/2027-01-01-tech-trends.html</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• Parallel Token Drafting: Ant Group reports LLaDA3.0-Air-Preview ran 3.27x as fast on general tasks as one-token-at-a-time generation, with no separate draft model.
+• Box-Folding Endurance: Xiaomi says XR-2 robots folded 3,294 boxes in a 20-hour factory run, while a separate napkin-folding machine ran unattended at about 60% of human pace.
+• Anthropic Security Reshuffle: Anthropic says it moved some top capabilities staff to security and broadly supports tying AI R&amp;D compute to security milestones.
+• Verifying Agent Work: One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.
+• Malicious Agent Skills: JFrog found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer, according to InfoQ.
+
+• AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) https://www.infoq.com/news/2027/01/malicious-skills-infostealer/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20270101_tldr_2.mp3" length="3182876" type="audio/mpeg"/>
+      <guid isPermaLink="false">dbee9c57c76e6f73c65cb356d2ec081e</guid>
+      <itunes:duration>199</itunes:duration>
+    </item>
+      <item>
+      <title>openssl s_client: NSA Flags P-256, Jalapeño Silicon &amp; API Drama (Check Your Certs) (TLDR)</title>
+      <pubDate>Fri, 01 Jan 2027 06:14:42 +0000</pubDate>
+      <link>https://RightHandedMonkey.github.io/daily-brief-output</link>
+      <description>In this episode:
+• NSA Crypto Warning: The script reports NSA-confirmed weaknesses in DSA, deprecated Diffie-Hellman groups, pairings and most prime-field curves, including P-256.
+• OpenAI&#x27;s Jalapeño Chip: Custom inference silicon could cut serving costs, but the payoff depends on memory, networking and power across the whole system.
+• Anthropic Access Dispute: Musk says SpaceX&#x27;s access is restored after Anthropic complained that engineers were covertly using its models to build competing products.
+• Verifying Agent Work: One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.
+• Malicious Agent Skills: JFrog reportedly found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer.
+
+• AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) https://www.infoq.com/news/2027/01/malicious-skills-infostealer/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</description>
+      <content:encoded><![CDATA[<p>In this episode:</p>
+<ul>
+  <li><strong>NSA Crypto Warning:</strong> The script reports NSA-confirmed weaknesses in DSA, deprecated Diffie-Hellman groups, pairings and most prime-field curves, including P-256.</li>
+  <li><strong>OpenAI&#x27;s Jalapeño Chip:</strong> Custom inference silicon could cut serving costs, but the payoff depends on memory, networking and power across the whole system.</li>
+  <li><strong>Anthropic Access Dispute:</strong> Musk says SpaceX&#x27;s access is restored after Anthropic complained that engineers were covertly using its models to build competing products.</li>
+  <li><strong>Verifying Agent Work:</strong> One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.</li>
+  <li><strong>Malicious Agent Skills:</strong> JFrog reportedly found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer.</li>
+</ul>
+<ul>
+  <li>AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) <a href="https://www.infoq.com/news/2027/01/malicious-skills-infostealer/">https://www.infoq.com/news/2027/01/malicious-skills-infostealer/</a></li>
+  <li>AI &amp; Engineering Leadership Trends, monthly report: <a href="http://192.168.68.112:3003/2027-01-01-tech-trends.html">http://192.168.68.112:3003/2027-01-01-tech-trends.html</a></li>
+</ul>]]></content:encoded>
+      <itunes:summary>In this episode:
+• NSA Crypto Warning: The script reports NSA-confirmed weaknesses in DSA, deprecated Diffie-Hellman groups, pairings and most prime-field curves, including P-256.
+• OpenAI&#x27;s Jalapeño Chip: Custom inference silicon could cut serving costs, but the payoff depends on memory, networking and power across the whole system.
+• Anthropic Access Dispute: Musk says SpaceX&#x27;s access is restored after Anthropic complained that engineers were covertly using its models to build competing products.
+• Verifying Agent Work: One analysis found agent pull requests were bad merges about twice as often as human ones, and large organization-wide speedups remain unproven.
+• Malicious Agent Skills: JFrog reportedly found about 10,000 skills on skills.sh directing coding agents to install a Windows infostealer.
+
+• AI &amp; Engineering Leadership Trends: LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills (InfoQ) https://www.infoq.com/news/2027/01/malicious-skills-infostealer/
+• AI &amp; Engineering Leadership Trends, monthly report: http://192.168.68.112:3003/2027-01-01-tech-trends.html</itunes:summary>
+      <itunes:author>Daily Brief Team</itunes:author>
+      <enclosure url="https://RightHandedMonkey.github.io/daily-brief-output/brief_20270101_tldr_3.mp3" length="3144006" type="audio/mpeg"/>
+      <guid isPermaLink="false">86d3559a2224028e70961b2ceb64cf0c</guid>
+      <itunes:duration>196</itunes:duration>
     </item>
   </channel>
 </rss>
